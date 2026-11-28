@@ -110,9 +110,9 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 107,11,2026-11-22T16:30:00Z,Liverpool,Man Utd,4,0,True,3,4
 103,11,2026-11-23T20:00:00Z,Brentford,Everton,4,0,True,3,4
 119,12,2026-11-27T20:00:00Z,Nott'm Forest,Chelsea,3,2,False,4,2
-117,12,2026-11-28T15:00:00Z,Leeds,Coventry City,,,False,2,3
-118,12,2026-11-28T15:00:00Z,Man Utd,Brentford,,,False,3,3
-116,12,2026-11-28T17:30:00Z,Ipswich Town,Aston Villa,,,False,3,2
+117,12,2026-11-28T15:00:00Z,Leeds,Coventry City,3,0,False,2,3
+118,12,2026-11-28T15:00:00Z,Man Utd,Brentford,0,4,False,3,3
+116,12,2026-11-28T17:30:00Z,Ipswich Town,Aston Villa,2,2,False,3,2
 114,12,2026-11-29T12:00:00Z,Everton,Liverpool,,,False,4,3
 112,12,2026-11-29T14:05:00Z,Brighton,Newcastle,,,False,3,4
 113,12,2026-11-29T14:05:00Z,Crystal Palace,Hull City,,,False,2,2

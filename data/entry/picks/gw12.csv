@@ -3,7 +3,7 @@ slot,web_name,team,pos,multiplier,captain,vice,minutes,raw_points,effective_poin
 2,Silva,Bournemouth,DEF,1,False,False,90,4,4,17,0
 3,De Cuyper,Brighton,DEF,1,False,False,90,2,2,2,0
 4,Justin,Leeds,DEF,1,False,False,90,6,6,26,0
-5,Groß,Brighton,MID,1,False,False,90,2,2,8,0
+5,Groß,Brighton,MID,1,False,False,90,2,2,9,0
 6,Gibbs-White,Nott'm Forest,MID,2,True,False,90,13,26,39,1
 7,E.Le Fée,Sunderland,MID,1,False,False,68,1,1,8,0
 8,Tavernier,Bournemouth,MID,1,False,False,90,10,10,38,3

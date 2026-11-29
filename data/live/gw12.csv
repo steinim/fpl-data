@@ -10,7 +10,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 53,Manzambi,Aston Villa,MID,6.2,90,0,1,0,2,0,14,2,39,0,0,9
 88,Kayode,Brentford,DEF,4.5,90,0,1,1,0,0,5,0,38,0,0,9
 156,Neto,Chelsea,MID,6.6,90,0,2,0,3,0,4,2,42,1,0,9
-305,Davis,Ipswich Town,DEF,4.0,90,1,0,0,2,0,10,0,18,0,0,9
+305,Davis,Ipswich Town,DEF,4.0,90,1,0,0,2,0,10,0,22,0,0,9
 334,Muharemović,Leeds,DEF,5.2,90,0,0,1,0,0,17,0,30,0,0,8
 598,Elvedi,Leeds,DEF,4.5,90,0,0,1,0,0,20,0,28,0,0,8
 52,Alysson,Aston Villa,MID,4.9,67,1,0,0,2,0,5,1,28,1,0,7
@@ -33,15 +33,15 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 201,Muñoz,Nott'm Forest,DEF,5.2,90,0,1,0,2,0,2,0,8,0,0,4
 426,B.Fernandes,Man Utd,MID,11.6,90,0,0,0,4,0,12,0,16,0,0,4
 486,McAtee,Nott'm Forest,MID,5.5,90,0,0,0,2,0,14,0,25,0,0,4
-37,Lindelöf,Aston Villa,DEF,4.5,90,0,0,0,2,0,12,0,6,0,0,3
-47,Kamara,Aston Villa,MID,5.0,90,0,0,0,2,0,12,0,12,1,0,3
+37,Lindelöf,Aston Villa,DEF,4.5,90,0,0,0,2,0,13,0,6,0,0,3
+47,Kamara,Aston Villa,MID,5.0,90,0,0,0,2,0,13,0,12,1,0,3
 86,Lewis-Potter,Brentford,MID,5.5,90,0,0,1,0,0,11,0,27,0,0,3
 96,Damsgaard,Brentford,MID,5.2,69,0,0,1,0,0,11,0,15,0,0,3
 98,Janelt,Brentford,MID,5.0,90,0,0,1,0,0,10,0,11,0,0,3
 105,Anthony,Brentford,MID,5.9,86,0,0,1,0,0,6,0,8,0,0,3
 267,Lukić,Ipswich Town,MID,4.9,90,0,0,0,2,0,12,0,14,1,0,3
 300,Walton,Ipswich Town,GKP,4.4,90,0,0,0,2,6,0,0,18,0,0,3
-304,O'Shea,Ipswich Town,DEF,4.0,90,0,0,0,2,0,11,0,5,0,0,3
+304,O'Shea,Ipswich Town,DEF,4.0,90,0,0,0,2,0,10,0,5,0,0,3
 336,Okafor,Leeds,MID,5.8,69,0,0,1,0,0,6,0,17,0,0,3
 345,Tanaka,Leeds,MID,4.9,69,0,0,1,0,0,7,0,16,0,0,3
 472,Murillo,Nott'm Forest,DEF,5.5,90,0,0,0,2,0,10,0,10,0,0,3
@@ -65,7 +65,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 597,Suzuki,Aston Villa,GKP,5.1,90,0,0,0,2,3,0,0,8,0,0,2
 599,Cherif,Coventry City,FWD,5.0,62,0,0,0,2,0,1,0,5,0,0,2
 619,Palacios,Ipswich Town,MID,5.0,67,0,0,0,2,0,8,0,13,0,0,2
-36,Maatsen,Aston Villa,DEF,4.4,90,0,0,0,2,0,9,0,17,0,0,1
+36,Maatsen,Aston Villa,DEF,4.4,90,0,0,0,2,0,9,0,19,0,0,1
 45,McGinn,Aston Villa,MID,5.5,77,0,0,0,2,0,5,0,24,1,0,1
 46,Barkley,Aston Villa,MID,4.9,12,0,0,0,0,0,1,0,3,0,0,1
 91,Pinnock,Coventry City,DEF,4.5,90,0,0,0,3,0,8,0,-1,0,0,1
@@ -106,7 +106,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 592,Ouattara,Ipswich Town,DEF,4.0,90,0,0,0,2,0,3,0,-4,0,0,1
 618,Goretzka,Aston Villa,MID,5.9,12,0,0,0,0,0,1,0,2,0,0,1
 620,Diouf,Brentford,DEF,4.4,3,0,0,0,0,0,0,0,3,0,0,1
-630,Harwood-Bellis,Aston Villa,DEF,4.5,67,0,0,0,2,0,2,0,4,0,0,1
+630,Harwood-Bellis,Aston Villa,DEF,4.5,67,0,0,0,2,0,1,0,4,0,0,1
 631,Mbaye,Aston Villa,MID,6.0,22,0,0,0,0,0,1,0,6,0,0,1
 640,Flemming,Ipswich Town,FWD,5.5,16,0,0,0,0,0,1,0,6,0,0,1
 641,Bard,Leeds,DEF,4.5,7,0,0,0,0,0,3,0,4,0,0,1
@@ -141,7 +141,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 29,M.Bizot,Aston Villa,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 30,Digne,Aston Villa,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 31,Konsa,Arsenal,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
-32,Cash,Aston Villa,DEF,4.3,22,0,0,0,0,0,2,0,2,1,0,0
+32,Cash,Aston Villa,DEF,4.3,22,0,0,0,0,0,3,0,0,1,0,0
 33,Mings,Aston Villa,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 35,Bogarde,Aston Villa,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 38,A.García,Aston Villa,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -231,7 +231,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 148,Hato,Chelsea,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 150,M.Sarr,Chelsea,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 153,Disasi,Crystal Palace,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
-155,Enzo,Man City,MID,6.9,0,0,0,0,0,0,0,0,0,0,0,0
+155,Enzo,Man City,MID,6.8,0,0,0,0,0,0,0,0,0,0,0,0
 157,Estêvão,Chelsea,MID,6.3,0,0,0,0,0,0,0,0,0,0,0,0
 158,Gittens,Chelsea,MID,5.8,0,0,0,0,0,0,0,0,0,0,0,0
 160,Garnacho,Aston Villa,MID,5.6,0,0,0,0,0,0,0,0,0,0,0,0
@@ -250,7 +250,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 180,Woolfenden,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 181,Brau,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 182,Amenda,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
-186,Mason-Clark,Coventry City,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
+186,Mason-Clark,Coventry City,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 187,Eccles,Coventry City,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 189,Shepherd,Coventry City,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 190,Tchaouna,Coventry City,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
@@ -289,7 +289,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 226,Pickford,Everton,GKP,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 227,Travers,Everton,GKP,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 228,King,Everton,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
-229,Tarkowski,Everton,DEF,6.2,0,0,0,0,0,0,0,0,0,0,0,0
+229,Tarkowski,Everton,DEF,6.1,0,0,0,0,0,0,0,0,0,0,0,0
 230,Branthwaite,Everton,DEF,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 231,Keane,Everton,DEF,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 232,O'Brien,Everton,DEF,4.8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -377,7 +377,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 324,Mehmeti,Ipswich Town,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 325,Darlow,Man Utd,GKP,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 326,Perri,Leeds,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
-327,Bijol,Leeds,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
+327,Bijol,Leeds,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 328,Struijk,Brighton,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 329,Rodon,Leeds,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 333,Bornauw,Leeds,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -406,7 +406,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 365,Ramsay,Liverpool,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 366,Wirtz,Liverpool,MID,7.6,0,0,0,0,0,0,0,0,0,0,0,0
 367,Gakpo,Liverpool,MID,7.1,0,0,0,0,0,0,0,0,0,0,0,0
-368,Szoboszlai,Liverpool,MID,6.7,0,0,0,0,0,0,0,0,0,0,0,0
+368,Szoboszlai,Liverpool,MID,6.8,0,0,0,0,0,0,0,0,0,0,0,0
 369,Ngumoha,Liverpool,MID,5.7,0,0,0,0,0,0,0,0,0,0,0,0
 370,Chiesa,Liverpool,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
 371,Gravenberch,Liverpool,MID,5.8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -449,7 +449,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 409,Mukasa,Man City,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 410,Monga,Man City,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 411,Haaland,Man City,FWD,15.7,0,0,0,0,0,0,0,0,0,0,0,0
-412,Lammens,Man Utd,GKP,4.8,90,0,0,0,4,0,0,0,-9,0,0,0
+412,Lammens,Man Utd,GKP,4.7,90,0,0,0,4,0,0,0,-9,0,0,0
 413,Bayindir,Man Utd,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 414,Heaton,Man Utd,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 416,De Ligt,Man Utd,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -494,7 +494,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 466,Neave,Newcastle,FWD,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 468,John,Nott'm Forest,GKP,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 470,Morato,Nott'm Forest,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-473,Aina,Nott'm Forest,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
+473,Aina,Nott'm Forest,DEF,4.1,0,0,0,0,0,0,0,0,0,0,0,0
 475,Savona,Nott'm Forest,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 476,O.Richards,Nott'm Forest,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 477,Abbott,Nott'm Forest,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0

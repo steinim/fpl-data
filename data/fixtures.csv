@@ -119,7 +119,7 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 115,12,2026-11-29T14:05:00Z,Fulham,Bournemouth,1,2,True,3,3
 120,12,2026-11-29T14:05:00Z,Sunderland,Spurs,0,2,True,3,3
 111,12,2026-11-29T16:30:00Z,Arsenal,Man City,2,2,True,4,5
-125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,,,False,2,2
+125,13,2026-12-01T20:00:00Z,Coventry City,Ipswich Town,2,0,False,2,2
 124,13,2026-12-02T19:30:00Z,Chelsea,Crystal Palace,,,False,2,4
 126,13,2026-12-02T19:30:00Z,Hull City,Nott'm Forest,,,False,3,2
 127,13,2026-12-02T19:30:00Z,Liverpool,Sunderland,,,False,2,4

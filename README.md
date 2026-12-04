@@ -42,6 +42,13 @@ i noen minutter — ikke sanntid under kamp, men presist til rundeoppgjør.
 
 ## Kjøreplan
 
-Fire faste kjøringer daglig (01:45, 07:45, 13:45, 19:45 UTC) pluss fem ekstra
-fredag–mandag under kampvinduet. Live-data for gjeldende runde overskrives ved
-hver kjøring; ferdige runder hentes bare én gang.
+GitHub dropper og forsinker planlagte kjøringer (nov–des 2026: ofte 1 av 4 per
+døgn, 1,5–3 t sent). Workflowen forsøker derfor hver halvtime (`:07` og `:37`
+UTC), og `scripts/skal_hente.py` avgjør om en henting trengs:
+
+1. Prisendringer: første forsøk etter 01:35 UTC.
+2. Kampvindu fre–man 11–23 UTC: når forrige henting er eldre enn 100 min.
+3. Ellers: når forrige henting er eldre enn 5 t 30 min.
+
+Manuell kjøring (Run workflow) henter alltid. Live-data for gjeldende runde
+overskrives ved hver henting; ferdige runder hentes bare én gang.

@@ -128,7 +128,7 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 122,13,2026-12-02T20:15:00Z,Bournemouth,Brighton,0,0,False,4,4
 123,13,2026-12-02T20:15:00Z,Brentford,Arsenal,1,1,False,4,4
 129,13,2026-12-02T20:15:00Z,Newcastle,Man Utd,2,1,False,3,3
-130,13,2026-12-03T20:00:00Z,Spurs,Fulham,,,False,2,3
+130,13,2026-12-03T20:00:00Z,Spurs,Fulham,1,1,False,2,3
 134,14,2026-12-05T12:30:00Z,Chelsea,Liverpool,,,False,4,4
 131,14,2026-12-05T15:00:00Z,Aston Villa,Crystal Palace,,,False,2,3
 132,14,2026-12-05T15:00:00Z,Bournemouth,Hull City,,,False,2,4

@@ -2,10 +2,11 @@ name: FPL snapshot
 
 on:
   schedule:
-    # UTC. 01:45 fanger prisendringene (som settes ca. 01:30 UK-tid).
-    - cron: "45 1,7,13,19 * * *"
-    # Tettere under kampvinduet fre-man, for aa fange live-poeng og bonus.
-    - cron: "20 12,15,17,19,21 * * 5,6,0,1"
+    # UTC. GitHub dropper og forsinker planlagte kjoringer (nov-des 2026: 1 av 4
+    # per dogn, 1,5-3 t sent). Derfor forsok hver halvtime paa skjeve minutter;
+    # scripts/skal_hente.py avgjor om en henting trengs (prisendring 01:35,
+    # kampvindu fre-man 11-23 hvert 100. min, ellers hver 5,5 t).
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -25,20 +26,23 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Diagnose
-        env:
-          FPL_ENTRY_ID: "1561629"
+      - name: Trengs henting?
+        id: vakt
         run: |
-          echo "entry=[$FPL_ENTRY_ID] len=${#FPL_ENTRY_ID}"
-          ls -la
-          ls -la scripts || echo "scripts/ finnes ikke"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "hent=true" >> "$GITHUB_OUTPUT"; echo "manuell kjoring"
+          else
+            python scripts/skal_hente.py
+          fi
 
       - name: Hent FPL-data
+        if: steps.vakt.outputs.hent == 'true'
         env:
           FPL_ENTRY_ID: "1561629"
         run: python scripts/fetch_fpl.py
 
       - name: Commit endringer
+        if: steps.vakt.outputs.hent == 'true'
         run: |
           git config user.name "fpl-snapshot"
           git config user.email "actions@github.com"
@@ -47,5 +51,6 @@ jobs:
             echo "ingen endringer"
           else
             git commit -m "snapshot $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase
             git push
           fi

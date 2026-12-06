@@ -48579,20 +48579,20 @@
       "value": 19
      },
      {
-      "element": 214,
-      "value": 18
-     },
-     {
       "element": 643,
       "value": 17
      },
      {
-      "element": 153,
-      "value": 11
+      "element": 214,
+      "value": 16
      },
      {
       "element": 198,
       "value": 10
+     },
+     {
+      "element": 153,
+      "value": 8
      },
      {
       "element": 210,
@@ -48611,16 +48611,16 @@
       "value": 3
      },
      {
-      "element": 207,
-      "value": 2
-     },
-     {
       "element": 222,
       "value": 2
      },
      {
       "element": 203,
       "value": -1
+     },
+     {
+      "element": 202,
+      "value": -2
      },
      {
       "element": 588,
@@ -48649,19 +48649,15 @@
       "value": 18
      },
      {
-      "element": 54,
-      "value": 9
-     },
-     {
       "element": 53,
       "value": 8
      },
      {
-      "element": 32,
-      "value": 5
+      "element": 54,
+      "value": 8
      },
      {
-      "element": 630,
+      "element": 32,
       "value": 5
      },
      {
@@ -48677,6 +48673,10 @@
       "value": 4
      },
      {
+      "element": 630,
+      "value": 4
+     },
+     {
       "element": 46,
       "value": 3
      },
@@ -48686,7 +48686,7 @@
      },
      {
       "element": 166,
-      "value": -2
+      "value": 1
      }
     ],
     "identifier": "bps"
@@ -48695,27 +48695,23 @@
     "a": [
      {
       "element": 203,
-      "value": 13
+      "value": 12
      },
      {
       "element": 153,
-      "value": 12
+      "value": 11
      },
      {
       "element": 202,
       "value": 9
      },
      {
-      "element": 211,
+      "element": 207,
       "value": 9
      },
      {
-      "element": 207,
-      "value": 8
-     },
-     {
-      "element": 647,
-      "value": 8
+      "element": 211,
+      "value": 9
      },
      {
       "element": 210,
@@ -48726,12 +48722,16 @@
       "value": 7
      },
      {
+      "element": 647,
+      "value": 7
+     },
+     {
       "element": 643,
       "value": 5
      },
      {
       "element": 588,
-      "value": 3
+      "value": 4
      },
      {
       "element": 223,
@@ -48768,16 +48768,16 @@
       "value": 5
      },
      {
+      "element": 54,
+      "value": 5
+     },
+     {
       "element": 32,
       "value": 4
      },
      {
-      "element": 54,
-      "value": 4
-     },
-     {
       "element": 53,
-      "value": 3
+      "value": 4
      },
      {
       "element": 631,
@@ -48800,7 +48800,7 @@
       "value": 1
      },
      {
-      "element": 166,
+      "element": 618,
       "value": 1
      }
     ],
@@ -48910,10 +48910,6 @@
       "value": 2
      },
      {
-      "element": 279,
-      "value": 1
-     },
-     {
       "element": 286,
       "value": 1
      }
@@ -48925,15 +48921,11 @@
     "a": [
      {
       "element": 572,
-      "value": 44
+      "value": 45
      },
      {
       "element": 589,
-      "value": 28
-     },
-     {
-      "element": 279,
-      "value": 27
+      "value": 29
      },
      {
       "element": 286,
@@ -48941,10 +48933,14 @@
      },
      {
       "element": 638,
-      "value": 25
+      "value": 26
      },
      {
       "element": 277,
+      "value": 24
+     },
+     {
+      "element": 279,
       "value": 24
      },
      {
@@ -48964,12 +48960,12 @@
       "value": 11
      },
      {
-      "element": 617,
+      "element": 289,
       "value": 8
      },
      {
-      "element": 289,
-      "value": 6
+      "element": 617,
+      "value": 7
      },
      {
       "element": 280,
@@ -48982,16 +48978,12 @@
      {
       "element": 574,
       "value": 3
-     },
-     {
-      "element": 632,
-      "value": 1
      }
     ],
     "h": [
      {
       "element": 68,
-      "value": 18
+      "value": 22
      },
      {
       "element": 70,
@@ -49000,10 +48992,6 @@
      {
       "element": 69,
       "value": 15
-     },
-     {
-      "element": 79,
-      "value": 13
      },
      {
       "element": 67,
@@ -49018,11 +49006,11 @@
       "value": 10
      },
      {
-      "element": 71,
-      "value": 8
+      "element": 79,
+      "value": 10
      },
      {
-      "element": 74,
+      "element": 71,
       "value": 8
      },
      {
@@ -49030,20 +49018,24 @@
       "value": 8
      },
      {
-      "element": 64,
+      "element": 74,
       "value": 7
      },
      {
       "element": 57,
+      "value": 6
+     },
+     {
+      "element": 64,
       "value": 5
      },
      {
       "element": 75,
-      "value": 4
+      "value": 5
      },
      {
       "element": 77,
-      "value": 4
+      "value": 3
      },
      {
       "element": 60,
@@ -49056,7 +49048,7 @@
     "a": [
      {
       "element": 289,
-      "value": 18
+      "value": 19
      },
      {
       "element": 279,
@@ -49079,28 +49071,28 @@
       "value": 7
      },
      {
-      "element": 642,
+      "element": 589,
       "value": 7
      },
      {
-      "element": 589,
-      "value": 6
-     },
-     {
-      "element": 617,
-      "value": 6
+      "element": 642,
+      "value": 7
      },
      {
       "element": 280,
       "value": 5
      },
      {
-      "element": 638,
+      "element": 286,
       "value": 5
      },
      {
-      "element": 286,
-      "value": 4
+      "element": 617,
+      "value": 5
+     },
+     {
+      "element": 638,
+      "value": 5
      },
      {
       "element": 632,
@@ -49130,7 +49122,7 @@
      },
      {
       "element": 71,
-      "value": 5
+      "value": 6
      },
      {
       "element": 566,
@@ -49312,12 +49304,12 @@
       "value": 19
      },
      {
-      "element": 304,
-      "value": 11
+      "element": 267,
+      "value": 12
      },
      {
-      "element": 267,
-      "value": 10
+      "element": 304,
+      "value": 11
      },
      {
       "element": 259,
@@ -49332,19 +49324,23 @@
       "value": 6
      },
      {
-      "element": 562,
+      "element": 640,
       "value": 6
      },
      {
-      "element": 640,
-      "value": 6
+      "element": 300,
+      "value": 5
      },
      {
       "element": 305,
       "value": 5
      },
      {
-      "element": 300,
+      "element": 591,
+      "value": 5
+     },
+     {
+      "element": 562,
       "value": 4
      },
      {
@@ -49353,10 +49349,6 @@
      },
      {
       "element": 310,
-      "value": 3
-     },
-     {
-      "element": 591,
       "value": 3
      },
      {
@@ -49386,19 +49378,19 @@
       "value": 17
      },
      {
-      "element": 345,
+      "element": 338,
       "value": 16
      },
      {
-      "element": 338,
-      "value": 15
+      "element": 347,
+      "value": 16
+     },
+     {
+      "element": 345,
+      "value": 14
      },
      {
       "element": 330,
-      "value": 13
-     },
-     {
-      "element": 347,
       "value": 13
      },
      {
@@ -49411,7 +49403,7 @@
      },
      {
       "element": 332,
-      "value": 7
+      "value": 5
      },
      {
       "element": 336,
@@ -49509,11 +49501,11 @@
       "value": 9
      },
      {
-      "element": 330,
-      "value": 7
+      "element": 338,
+      "value": 8
      },
      {
-      "element": 338,
+      "element": 330,
       "value": 7
      },
      {
@@ -49927,10 +49919,10 @@
   "code": 2645333,
   "event": 14,
   "finished": false,
-  "finished_provisional": false,
+  "finished_provisional": true,
   "id": 139,
   "kickoff_time": "2026-12-05T17:30:00Z",
-  "minutes": 81,
+  "minutes": 90,
   "provisional_start_time": false,
   "pulse_id": 0,
   "started": true,
@@ -49961,8 +49953,22 @@
     "identifier": "penalties_missed"
    },
    {
-    "a": [],
-    "h": [],
+    "a": [
+     {
+      "element": 614,
+      "value": 1
+     },
+     {
+      "element": 639,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 581,
+      "value": 1
+     }
+    ],
     "identifier": "yellow_cards"
    },
    {
@@ -49989,11 +49995,11 @@
     "a": [
      {
       "element": 109,
-      "value": 2
+      "value": 3
      },
      {
-      "element": 119,
-      "value": 1
+      "element": 504,
+      "value": 3
      }
     ],
     "h": [
@@ -50008,15 +50014,15 @@
     "a": [
      {
       "element": 109,
-      "value": 30
+      "value": 31
+     },
+     {
+      "element": 504,
+      "value": 31
      },
      {
       "element": 119,
       "value": 29
-     },
-     {
-      "element": 504,
-      "value": 28
      },
      {
       "element": 113,
@@ -50027,16 +50033,12 @@
       "value": 22
      },
      {
-      "element": 124,
-      "value": 18
-     },
-     {
       "element": 129,
-      "value": 15
+      "value": 20
      },
      {
-      "element": 639,
-      "value": 15
+      "element": 124,
+      "value": 17
      },
      {
       "element": 115,
@@ -50044,11 +50046,19 @@
      },
      {
       "element": 127,
-      "value": 14
+      "value": 11
+     },
+     {
+      "element": 639,
+      "value": 11
      },
      {
       "element": 125,
-      "value": 6
+      "value": 7
+     },
+     {
+      "element": 138,
+      "value": 4
      },
      {
       "element": 614,
@@ -50059,10 +50069,6 @@
       "value": 3
      },
      {
-      "element": 138,
-      "value": 3
-     },
-     {
       "element": 122,
       "value": 2
      }
@@ -50070,26 +50076,26 @@
     "h": [
      {
       "element": 472,
-      "value": 32
-     },
-     {
-      "element": 581,
-      "value": 27
+      "value": 31
      },
      {
       "element": 201,
-      "value": 23
+      "value": 24
      },
      {
       "element": 467,
-      "value": 22
-     },
-     {
-      "element": 469,
-      "value": 22
+      "value": 24
      },
      {
       "element": 474,
+      "value": 24
+     },
+     {
+      "element": 581,
+      "value": 23
+     },
+     {
+      "element": 469,
       "value": 20
      },
      {
@@ -50098,11 +50104,19 @@
      },
      {
       "element": 558,
-      "value": 11
+      "value": 17
      },
      {
       "element": 491,
-      "value": 10
+      "value": 11
+     },
+     {
+      "element": 488,
+      "value": 9
+     },
+     {
+      "element": 482,
+      "value": 7
      },
      {
       "element": 483,
@@ -50113,20 +50127,12 @@
       "value": 5
      },
      {
-      "element": 488,
-      "value": 5
-     },
-     {
       "element": 489,
       "value": 5
      },
      {
-      "element": 482,
-      "value": 3
-     },
-     {
       "element": 490,
-      "value": 2
+      "value": 3
      }
     ],
     "identifier": "bps"
@@ -50139,18 +50145,30 @@
      },
      {
       "element": 127,
-      "value": 8
-     },
-     {
-      "element": 124,
-      "value": 6
+      "value": 9
      },
      {
       "element": 504,
+      "value": 8
+     },
+     {
+      "element": 119,
+      "value": 6
+     },
+     {
+      "element": 129,
       "value": 6
      },
      {
       "element": 328,
+      "value": 6
+     },
+     {
+      "element": 614,
+      "value": 6
+     },
+     {
+      "element": 124,
       "value": 5
      },
      {
@@ -50158,19 +50176,11 @@
       "value": 4
      },
      {
-      "element": 129,
-      "value": 4
-     },
-     {
       "element": 113,
       "value": 3
      },
      {
-      "element": 119,
-      "value": 3
-     },
-     {
-      "element": 614,
+      "element": 123,
       "value": 3
      },
      {
@@ -50179,25 +50189,29 @@
      },
      {
       "element": 122,
-      "value": 1
+      "value": 2
      },
      {
       "element": 138,
-      "value": 1
+      "value": 2
      }
     ],
     "h": [
      {
-      "element": 472,
-      "value": 13
+      "element": 581,
+      "value": 17
      },
      {
-      "element": 581,
-      "value": 13
+      "element": 472,
+      "value": 15
      },
      {
       "element": 558,
-      "value": 12
+      "value": 14
+     },
+     {
+      "element": 201,
+      "value": 9
      },
      {
       "element": 489,
@@ -50208,10 +50222,6 @@
       "value": 7
      },
      {
-      "element": 201,
-      "value": 6
-     },
-     {
       "element": 480,
       "value": 6
      },
@@ -50220,19 +50230,27 @@
       "value": 6
      },
      {
+      "element": 474,
+      "value": 4
+     },
+     {
       "element": 491,
       "value": 4
      },
      {
-      "element": 474,
+      "element": 488,
+      "value": 3
+     },
+     {
+      "element": 482,
       "value": 2
      },
      {
       "element": 478,
-      "value": 2
+      "value": 1
      },
      {
-      "element": 488,
+      "element": 490,
       "value": 1
      }
     ],
@@ -50250,20 +50268,373 @@
   "code": 2645327,
   "event": 14,
   "finished": false,
-  "finished_provisional": false,
+  "finished_provisional": true,
   "id": 133,
   "kickoff_time": "2026-12-05T20:00:00Z",
-  "minutes": 0,
+  "minutes": 90,
   "provisional_start_time": false,
   "pulse_id": 0,
-  "started": false,
-  "stats": [],
+  "started": true,
+  "stats": [
+   {
+    "a": [
+     {
+      "element": 411,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 106,
+      "value": 1
+     }
+    ],
+    "identifier": "goals_scored"
+   },
+   {
+    "a": [
+     {
+      "element": 387,
+      "value": 1
+     }
+    ],
+    "h": [],
+    "identifier": "assists"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "own_goals"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "penalties_saved"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "penalties_missed"
+   },
+   {
+    "a": [
+     {
+      "element": 481,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 102,
+      "value": 1
+     }
+    ],
+    "identifier": "yellow_cards"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "red_cards"
+   },
+   {
+    "a": [
+     {
+      "element": 384,
+      "value": 3
+     }
+    ],
+    "h": [
+     {
+      "element": 82,
+      "value": 6
+     }
+    ],
+    "identifier": "saves"
+   },
+   {
+    "a": [
+     {
+      "element": 387,
+      "value": 2
+     }
+    ],
+    "h": [
+     {
+      "element": 106,
+      "value": 3
+     },
+     {
+      "element": 82,
+      "value": 1
+     }
+    ],
+    "identifier": "bonus"
+   },
+   {
+    "a": [
+     {
+      "element": 387,
+      "value": 28
+     },
+     {
+      "element": 411,
+      "value": 19
+     },
+     {
+      "element": 481,
+      "value": 19
+     },
+     {
+      "element": 155,
+      "value": 17
+     },
+     {
+      "element": 406,
+      "value": 17
+     },
+     {
+      "element": 397,
+      "value": 16
+     },
+     {
+      "element": 389,
+      "value": 15
+     },
+     {
+      "element": 384,
+      "value": 14
+     },
+     {
+      "element": 390,
+      "value": 12
+     },
+     {
+      "element": 237,
+      "value": 10
+     },
+     {
+      "element": 388,
+      "value": 9
+     },
+     {
+      "element": 398,
+      "value": 7
+     },
+     {
+      "element": 400,
+      "value": 5
+     },
+     {
+      "element": 399,
+      "value": 2
+     },
+     {
+      "element": 616,
+      "value": 2
+     },
+     {
+      "element": 391,
+      "value": -1
+     }
+    ],
+    "h": [
+     {
+      "element": 106,
+      "value": 29
+     },
+     {
+      "element": 82,
+      "value": 27
+     },
+     {
+      "element": 565,
+      "value": 14
+     },
+     {
+      "element": 87,
+      "value": 13
+     },
+     {
+      "element": 96,
+      "value": 13
+     },
+     {
+      "element": 98,
+      "value": 13
+     },
+     {
+      "element": 86,
+      "value": 11
+     },
+     {
+      "element": 95,
+      "value": 11
+     },
+     {
+      "element": 85,
+      "value": 10
+     },
+     {
+      "element": 88,
+      "value": 9
+     },
+     {
+      "element": 620,
+      "value": 9
+     },
+     {
+      "element": 105,
+      "value": 8
+     },
+     {
+      "element": 97,
+      "value": 5
+     },
+     {
+      "element": 100,
+      "value": 3
+     },
+     {
+      "element": 94,
+      "value": 2
+     },
+     {
+      "element": 102,
+      "value": -2
+     }
+    ],
+    "identifier": "bps"
+   },
+   {
+    "a": [
+     {
+      "element": 481,
+      "value": 11
+     },
+     {
+      "element": 390,
+      "value": 10
+     },
+     {
+      "element": 406,
+      "value": 9
+     },
+     {
+      "element": 237,
+      "value": 8
+     },
+     {
+      "element": 155,
+      "value": 6
+     },
+     {
+      "element": 388,
+      "value": 6
+     },
+     {
+      "element": 389,
+      "value": 6
+     },
+     {
+      "element": 411,
+      "value": 6
+     },
+     {
+      "element": 397,
+      "value": 5
+     },
+     {
+      "element": 387,
+      "value": 4
+     },
+     {
+      "element": 398,
+      "value": 3
+     },
+     {
+      "element": 399,
+      "value": 2
+     },
+     {
+      "element": 400,
+      "value": 2
+     },
+     {
+      "element": 616,
+      "value": 2
+     },
+     {
+      "element": 391,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 565,
+      "value": 8
+     },
+     {
+      "element": 85,
+      "value": 7
+     },
+     {
+      "element": 96,
+      "value": 7
+     },
+     {
+      "element": 86,
+      "value": 6
+     },
+     {
+      "element": 87,
+      "value": 6
+     },
+     {
+      "element": 105,
+      "value": 6
+     },
+     {
+      "element": 98,
+      "value": 4
+     },
+     {
+      "element": 88,
+      "value": 3
+     },
+     {
+      "element": 95,
+      "value": 3
+     },
+     {
+      "element": 97,
+      "value": 3
+     },
+     {
+      "element": 102,
+      "value": 2
+     },
+     {
+      "element": 106,
+      "value": 2
+     },
+     {
+      "element": 620,
+      "value": 2
+     },
+     {
+      "element": 94,
+      "value": 1
+     }
+    ],
+    "identifier": "defensive_contribution"
+   }
+  ],
   "team_a": 15,
   "team_a_difficulty": 4,
-  "team_a_score": null,
+  "team_a_score": 1,
   "team_h": 4,
   "team_h_difficulty": 4,
-  "team_h_score": null
+  "team_h_score": 1
  },
  {
   "code": 2645329,

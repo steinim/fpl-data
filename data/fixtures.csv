@@ -135,7 +135,7 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 136,14,2026-12-05T15:00:00Z,Leeds,Ipswich Town,2,1,False,2,3
 137,14,2026-12-05T16:35:00Z,Man Utd,Coventry City,3,1,False,2,3
 139,14,2026-12-05T17:30:00Z,Nott'm Forest,Brighton,0,0,False,4,2
-133,14,2026-12-05T20:00:00Z,Brentford,Man City,,,False,4,4
+133,14,2026-12-05T20:00:00Z,Brentford,Man City,1,1,False,4,4
 135,14,2026-12-06T14:00:00Z,Everton,Fulham,,,False,2,3
 138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,,,False,2,3
 140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,,,False,4,3

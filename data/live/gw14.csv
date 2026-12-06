@@ -88,7 +88,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 88,Kayode,Brentford,DEF,4.5,90,0,0,0,1,0,3,0,9,0,0,2
 91,Pinnock,Coventry City,DEF,4.5,90,0,0,0,3,0,11,0,-1,1,0,2
 95,O.Dango,Brentford,MID,6.2,90,0,0,0,1,0,3,0,11,0,0,2
-96,Damsgaard,Brentford,MID,5.2,84,0,0,0,1,0,7,0,13,0,0,2
+96,Damsgaard,Brentford,MID,5.2,84,0,0,0,1,0,8,0,13,0,0,2
 98,Janelt,Brentford,MID,5.0,79,0,0,0,1,0,4,0,13,0,0,2
 105,Anthony,Brentford,MID,5.9,66,0,0,0,1,0,6,0,8,0,0,2
 125,Georginio,Brighton,FWD,5.2,78,0,0,1,0,0,4,0,7,0,0,2
@@ -179,7 +179,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 391,Gvardiol,Man City,DEF,5.5,24,0,0,0,1,0,1,0,-1,0,0,1
 398,Foden,Man City,MID,6.8,35,0,0,0,1,0,3,0,7,0,0,1
 399,Cherki,Man City,MID,7.6,13,0,0,0,1,0,2,0,2,0,0,1
-400,Doku,Man City,MID,7.5,24,0,0,0,1,0,2,0,5,0,0,1
+400,Doku,Man City,MID,7.5,24,0,0,0,1,0,3,0,5,0,0,1
 406,Kovačić,Man City,MID,5.3,54,0,0,0,0,0,9,0,17,0,0,1
 420,Yoro,Man Utd,DEF,4.8,3,0,0,0,0,0,2,0,3,0,0,1
 421,Heaven,Man Utd,DEF,4.2,45,0,0,0,1,0,2,0,1,0,0,1

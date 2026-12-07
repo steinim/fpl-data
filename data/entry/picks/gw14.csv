@@ -11,6 +11,6 @@ slot,web_name,team,pos,multiplier,captain,vice,minutes,raw_points,effective_poin
 10,Barry,Everton,FWD,1,False,False,90,8,8,26,2
 11,Haaland,Man City,FWD,1,False,True,90,6,6,19,0
 12,Tzolakis,Hull City,GKP,0,False,False,90,11,0,45,3
-13,Van Hecke,Spurs,DEF,0,False,False,79,2,0,9,0
+13,Van Hecke,Spurs,DEF,0,False,False,90,2,0,10,0
 14,Thomas,Coventry City,DEF,0,False,False,90,1,0,3,0
 15,E.Le Fée,Sunderland,MID,0,False,False,0,0,0,0,0

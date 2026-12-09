@@ -117,7 +117,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 73,Adams,Bournemouth,MID,5.0,62,0,0,0,1,0,7,0,12,0,0,2
 79,Evanilson,Bournemouth,FWD,6.8,90,0,0,0,2,0,3,0,10,0,0,2
 85,Van den Berg,Brentford,DEF,4.9,90,0,0,0,1,0,7,0,10,0,0,2
-86,Lewis-Potter,Brentford,MID,5.5,66,0,0,0,1,0,6,0,11,0,0,2
+86,Lewis-Potter,Brentford,MID,5.6,66,0,0,0,1,0,6,0,11,0,0,2
 87,Ajer,Brentford,DEF,4.6,90,0,0,0,1,0,6,0,13,0,0,2
 88,Kayode,Brentford,DEF,4.5,90,0,0,0,1,0,3,0,9,0,0,2
 91,Pinnock,Coventry City,DEF,4.5,90,0,0,0,3,0,11,0,-1,1,0,2
@@ -313,7 +313,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 29,M.Bizot,Aston Villa,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 30,Digne,Aston Villa,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 32,Cash,Aston Villa,DEF,4.3,45,0,0,0,3,0,4,0,5,0,0,0
-33,Mings,Aston Villa,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
+33,Mings,Aston Villa,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 35,Bogarde,Aston Villa,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 36,Maatsen,Aston Villa,DEF,4.4,90,0,0,0,3,0,6,0,4,1,0,0
 38,A.García,Aston Villa,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0

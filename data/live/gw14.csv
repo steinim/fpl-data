@@ -105,7 +105,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 617,Cho,Hull City,MID,5.0,63,0,0,1,0,0,5,0,7,0,0,3
 642,Thomas,Hull City,MID,5.5,70,0,0,1,0,0,7,0,14,0,0,3
 5,J.Timber,Arsenal,DEF,6.5,90,0,0,0,1,0,7,0,14,0,0,2
-8,Calafiori,Arsenal,DEF,5.7,60,0,0,0,1,0,4,0,4,0,0,2
+8,Calafiori,Arsenal,DEF,5.6,60,0,0,0,1,0,4,0,4,0,0,2
 14,Eze,Arsenal,MID,6.2,90,0,0,0,1,0,9,0,23,0,0,2
 15,Ødegaard,Arsenal,MID,6.6,61,0,0,0,1,0,0,0,12,0,0,2
 16,Madueke,Arsenal,MID,6.2,69,0,0,0,1,0,4,0,10,0,0,2
@@ -212,7 +212,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 207,Mingueza,Crystal Palace,DEF,4.2,90,0,0,0,3,0,9,0,0,0,0,1
 213,Lerma,Crystal Palace,MID,4.8,2,0,0,0,1,0,1,0,3,0,0,1
 222,Strand Larsen,Crystal Palace,FWD,5.9,12,0,0,0,3,0,1,0,2,0,0,1
-231,Keane,Everton,DEF,4.7,90,0,0,0,2,0,8,0,3,0,0,1
+231,Keane,Everton,DEF,4.6,90,0,0,0,2,0,8,0,3,0,0,1
 233,Mykolenko,Everton,DEF,4.5,90,0,0,0,2,0,4,0,6,0,0,1
 237,Ndiaye,Man City,MID,5.7,54,0,0,0,0,0,8,0,10,0,0,1
 241,McNeil,Crystal Palace,MID,5.2,21,0,0,0,3,0,1,0,8,0,0,1
@@ -402,7 +402,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 195,Simms,Coventry City,FWD,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 196,Markelo,Coventry City,FWD,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 197,Bassette,Coventry City,FWD,4.5,0,0,0,0,0,0,0,0,0,0,0,0
-199,Benitez,Crystal Palace,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
+199,Benitez,Crystal Palace,GKP,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 200,Lacroix,Chelsea,DEF,5.8,0,0,0,0,0,0,0,0,0,0,0,0
 204,Mitchell,Crystal Palace,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 205,Sosa,Crystal Palace,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -426,7 +426,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 234,Patterson,Everton,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 235,Aznou,Everton,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 240,Iroegbunam,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-243,Alcaraz,Everton,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
+243,Alcaraz,Everton,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 248,Beto,Everton,FWD,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 251,Lecomte,Fulham,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 252,McNally,Fulham,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0

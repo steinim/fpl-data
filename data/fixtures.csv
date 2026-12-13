@@ -139,10 +139,10 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 135,14,2026-12-06T14:00:00Z,Everton,Fulham,2,2,True,2,3
 138,14,2026-12-06T14:00:00Z,Newcastle,Sunderland,0,1,True,2,3
 140,14,2026-12-06T16:30:00Z,Spurs,Arsenal,1,1,True,4,3
-145,15,2026-12-12T15:00:00Z,Fulham,Brentford,,,False,3,3
-147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,,,False,3,2
-148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,,,False,3,4
-149,15,2026-12-12T17:30:00Z,Man City,Chelsea,,,False,4,5
+145,15,2026-12-12T15:00:00Z,Fulham,Brentford,0,2,False,3,3
+147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,0,3,False,3,2
+148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,0,0,False,3,4
+149,15,2026-12-12T17:30:00Z,Man City,Chelsea,3,3,False,4,5
 141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,,,False,3,5
 142,15,2026-12-13T14:00:00Z,Brighton,Everton,,,False,3,4
 150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,,,False,3,3

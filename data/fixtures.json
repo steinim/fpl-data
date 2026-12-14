@@ -737,10 +737,10 @@
    }
   ],
   "team_a": 16,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 11,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -1795,7 +1795,7 @@
    }
   ],
   "team_a": 13,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -3719,10 +3719,10 @@
    }
   ],
   "team_a": 6,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 3,
   "team_h": 10,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 2
  },
  {
@@ -4487,7 +4487,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 2,
   "team_h": 14,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -4852,7 +4852,7 @@
    }
   ],
   "team_a": 9,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -5230,7 +5230,7 @@
   "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 7,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 0
  },
  {
@@ -6346,7 +6346,7 @@
    }
   ],
   "team_a": 4,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 1,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -9231,7 +9231,7 @@
    }
   ],
   "team_a": 8,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 3,
   "team_h": 10,
   "team_h_difficulty": 2,
@@ -9921,7 +9921,7 @@
    }
   ],
   "team_a": 19,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -10269,7 +10269,7 @@
    }
   ],
   "team_a": 2,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 11,
   "team_h_difficulty": 3,
@@ -10657,7 +10657,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 9,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -11033,7 +11033,7 @@
   "team_a_difficulty": 5,
   "team_a_score": 1,
   "team_h": 1,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 2
  },
  {
@@ -11406,7 +11406,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 2,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 1
  },
  {
@@ -11775,7 +11775,7 @@
    }
   ],
   "team_a": 4,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -12187,7 +12187,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 2,
   "team_h": 6,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 2
  },
  {
@@ -14748,7 +14748,7 @@
    }
   ],
   "team_a": 17,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 1,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -15104,7 +15104,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 4,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 3
  },
  {
@@ -16627,7 +16627,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 17,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 2
  },
  {
@@ -16953,7 +16953,7 @@
    }
   ],
   "team_a": 7,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 18,
   "team_h_difficulty": 2,
@@ -17295,7 +17295,7 @@
    }
   ],
   "team_a": 14,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 3,
   "team_h_difficulty": 4,
@@ -17632,7 +17632,7 @@
    }
   ],
   "team_a": 8,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 13,
   "team_h_difficulty": 2,
@@ -18356,10 +18356,10 @@
    }
   ],
   "team_a": 16,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 10,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 1
  },
  {
@@ -21027,7 +21027,7 @@
   "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 8,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 3
  },
  {
@@ -21400,7 +21400,7 @@
    }
   ],
   "team_a": 9,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 11,
   "team_h_difficulty": 3,
@@ -22509,7 +22509,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 9,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 0
  },
  {
@@ -23270,10 +23270,10 @@
    }
   ],
   "team_a": 11,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 0,
   "team_h": 10,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 1
  },
  {
@@ -24402,7 +24402,7 @@
    }
   ],
   "team_a": 20,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 3,
   "team_h_difficulty": 2,
@@ -25142,10 +25142,10 @@
    }
   ],
   "team_a": 16,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 1,
   "team_h": 13,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 1
  },
  {
@@ -25479,7 +25479,7 @@
    }
   ],
   "team_a": 1,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 18,
   "team_h_difficulty": 4,
@@ -26213,7 +26213,7 @@
   "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 12,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 1
  },
  {
@@ -28374,7 +28374,7 @@
    }
   ],
   "team_a": 4,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 11,
   "team_h_difficulty": 3,
@@ -29817,7 +29817,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 6,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -30184,7 +30184,7 @@
    }
   ],
   "team_a": 13,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -30533,7 +30533,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 4,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -31276,7 +31276,7 @@
    }
   ],
   "team_a": 12,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 11,
   "team_h_difficulty": 2,
@@ -33835,7 +33835,7 @@
    }
   ],
   "team_a": 19,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -34208,7 +34208,7 @@
   "team_a_difficulty": 5,
   "team_a_score": 0,
   "team_h": 1,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 1
  },
  {
@@ -34560,7 +34560,7 @@
    }
   ],
   "team_a": 17,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -34919,7 +34919,7 @@
    }
   ],
   "team_a": 15,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 18,
   "team_h_difficulty": 4,
@@ -36432,7 +36432,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 20,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 1
  },
  {
@@ -37897,10 +37897,10 @@
    }
   ],
   "team_a": 18,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 3,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -39815,7 +39815,7 @@
    }
   ],
   "team_a": 5,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 11,
   "team_h_difficulty": 4,
@@ -40192,7 +40192,7 @@
   "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 14,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 4
  },
  {
@@ -40924,10 +40924,10 @@
    }
   ],
   "team_a": 6,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 18,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 3
  },
  {
@@ -41298,7 +41298,7 @@
    }
   ],
   "team_a": 7,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 0,
   "team_h": 13,
   "team_h_difficulty": 2,
@@ -43195,7 +43195,7 @@
   "team_a_difficulty": 2,
   "team_a_score": 3,
   "team_h": 8,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 2
  },
  {
@@ -43586,7 +43586,7 @@
    }
   ],
   "team_a": 3,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 2,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -45436,10 +45436,10 @@
    }
   ],
   "team_a": 18,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 11,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 1
  },
  {
@@ -46895,7 +46895,7 @@
    }
   ],
   "team_a": 5,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 3,
   "team_h_difficulty": 4,
@@ -47643,7 +47643,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 1,
   "team_h": 17,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -49165,10 +49165,10 @@
    }
   ],
   "team_a": 11,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 3,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": 0
  },
  {
@@ -49541,7 +49541,7 @@
    }
   ],
   "team_a": 12,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": 1,
   "team_h": 13,
   "team_h_difficulty": 2,
@@ -50258,7 +50258,7 @@
    }
   ],
   "team_a": 5,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": 0,
   "team_h": 18,
   "team_h_difficulty": 4,
@@ -52073,7 +52073,7 @@
    }
   ],
   "team_a": 4,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": 2,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -53149,7 +53149,7 @@
   "team_a_difficulty": 5,
   "team_a_score": 3,
   "team_h": 15,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": 3
  },
  {
@@ -54253,7 +54253,7 @@
   "team_a_difficulty": 3,
   "team_a_score": 2,
   "team_h": 20,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
@@ -54975,27 +54975,395 @@
   "team_a_difficulty": 2,
   "team_a_score": 1,
   "team_h": 8,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": 2
  },
  {
   "code": 2645340,
   "event": 15,
   "finished": false,
-  "finished_provisional": false,
+  "finished_provisional": true,
   "id": 146,
   "kickoff_time": "2026-12-14T20:00:00Z",
-  "minutes": 0,
+  "minutes": 90,
   "provisional_start_time": false,
   "pulse_id": 0,
-  "started": false,
-  "stats": [],
+  "started": true,
+  "stats": [
+   {
+    "a": [],
+    "h": [
+     {
+      "element": 295,
+      "value": 1
+     }
+    ],
+    "identifier": "goals_scored"
+   },
+   {
+    "a": [],
+    "h": [
+     {
+      "element": 282,
+      "value": 1
+     },
+     {
+      "element": 289,
+      "value": 1
+     }
+    ],
+    "identifier": "assists"
+   },
+   {
+    "a": [
+     {
+      "element": 496,
+      "value": 1
+     }
+    ],
+    "h": [],
+    "identifier": "own_goals"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "penalties_saved"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "penalties_missed"
+   },
+   {
+    "a": [
+     {
+      "element": 498,
+      "value": 1
+     },
+     {
+      "element": 499,
+      "value": 1
+     },
+     {
+      "element": 516,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 277,
+      "value": 1
+     },
+     {
+      "element": 282,
+      "value": 1
+     },
+     {
+      "element": 289,
+      "value": 1
+     },
+     {
+      "element": 295,
+      "value": 1
+     }
+    ],
+    "identifier": "yellow_cards"
+   },
+   {
+    "a": [],
+    "h": [],
+    "identifier": "red_cards"
+   },
+   {
+    "a": [
+     {
+      "element": 496,
+      "value": 5
+     }
+    ],
+    "h": [
+     {
+      "element": 572,
+      "value": 5
+     }
+    ],
+    "identifier": "saves"
+   },
+   {
+    "a": [],
+    "h": [
+     {
+      "element": 572,
+      "value": 3
+     },
+     {
+      "element": 282,
+      "value": 2
+     },
+     {
+      "element": 279,
+      "value": 1
+     }
+    ],
+    "identifier": "bonus"
+   },
+   {
+    "a": [
+     {
+      "element": 503,
+      "value": 15
+     },
+     {
+      "element": 515,
+      "value": 15
+     },
+     {
+      "element": 516,
+      "value": 14
+     },
+     {
+      "element": 601,
+      "value": 14
+     },
+     {
+      "element": 512,
+      "value": 13
+     },
+     {
+      "element": 522,
+      "value": 13
+     },
+     {
+      "element": 526,
+      "value": 13
+     },
+     {
+      "element": 496,
+      "value": 9
+     },
+     {
+      "element": 506,
+      "value": 6
+     },
+     {
+      "element": 521,
+      "value": 6
+     },
+     {
+      "element": 498,
+      "value": 5
+     },
+     {
+      "element": 499,
+      "value": 5
+     },
+     {
+      "element": 502,
+      "value": 5
+     },
+     {
+      "element": 401,
+      "value": 3
+     },
+     {
+      "element": 514,
+      "value": 3
+     },
+     {
+      "element": 147,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 572,
+      "value": 38
+     },
+     {
+      "element": 282,
+      "value": 27
+     },
+     {
+      "element": 279,
+      "value": 26
+     },
+     {
+      "element": 586,
+      "value": 22
+     },
+     {
+      "element": 277,
+      "value": 21
+     },
+     {
+      "element": 280,
+      "value": 21
+     },
+     {
+      "element": 290,
+      "value": 12
+     },
+     {
+      "element": 295,
+      "value": 12
+     },
+     {
+      "element": 589,
+      "value": 12
+     },
+     {
+      "element": 289,
+      "value": 11
+     },
+     {
+      "element": 642,
+      "value": 10
+     },
+     {
+      "element": 286,
+      "value": 9
+     },
+     {
+      "element": 574,
+      "value": 5
+     },
+     {
+      "element": 632,
+      "value": 4
+     },
+     {
+      "element": 585,
+      "value": 3
+     },
+     {
+      "element": 638,
+      "value": 3
+     }
+    ],
+    "identifier": "bps"
+   },
+   {
+    "a": [
+     {
+      "element": 516,
+      "value": 11
+     },
+     {
+      "element": 503,
+      "value": 8
+     },
+     {
+      "element": 147,
+      "value": 4
+     },
+     {
+      "element": 515,
+      "value": 4
+     },
+     {
+      "element": 526,
+      "value": 4
+     },
+     {
+      "element": 498,
+      "value": 3
+     },
+     {
+      "element": 499,
+      "value": 3
+     },
+     {
+      "element": 522,
+      "value": 3
+     },
+     {
+      "element": 512,
+      "value": 2
+     },
+     {
+      "element": 601,
+      "value": 2
+     },
+     {
+      "element": 401,
+      "value": 1
+     },
+     {
+      "element": 502,
+      "value": 1
+     },
+     {
+      "element": 514,
+      "value": 1
+     }
+    ],
+    "h": [
+     {
+      "element": 586,
+      "value": 19
+     },
+     {
+      "element": 277,
+      "value": 12
+     },
+     {
+      "element": 279,
+      "value": 11
+     },
+     {
+      "element": 589,
+      "value": 9
+     },
+     {
+      "element": 289,
+      "value": 6
+     },
+     {
+      "element": 280,
+      "value": 5
+     },
+     {
+      "element": 290,
+      "value": 5
+     },
+     {
+      "element": 282,
+      "value": 4
+     },
+     {
+      "element": 286,
+      "value": 4
+     },
+     {
+      "element": 295,
+      "value": 4
+     },
+     {
+      "element": 642,
+      "value": 4
+     },
+     {
+      "element": 632,
+      "value": 2
+     },
+     {
+      "element": 574,
+      "value": 1
+     },
+     {
+      "element": 638,
+      "value": 1
+     }
+    ],
+    "identifier": "defensive_contribution"
+   }
+  ],
   "team_a": 19,
-  "team_a_difficulty": 2,
-  "team_a_score": null,
+  "team_a_difficulty": 3,
+  "team_a_score": 0,
   "team_h": 11,
   "team_h_difficulty": 3,
-  "team_h_score": null
+  "team_h_score": 2
  },
  {
   "code": 2645347,
@@ -55029,7 +55397,7 @@
   "started": false,
   "stats": [],
   "team_a": 7,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 2,
@@ -55048,7 +55416,7 @@
   "started": false,
   "stats": [],
   "team_a": 10,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 2,
@@ -55070,7 +55438,7 @@
   "team_a_difficulty": 5,
   "team_a_score": null,
   "team_h": 15,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55124,7 +55492,7 @@
   "started": false,
   "stats": [],
   "team_a": 9,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -55165,7 +55533,7 @@
   "team_a_difficulty": 5,
   "team_a_score": null,
   "team_h": 1,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -55238,7 +55606,7 @@
   "started": false,
   "stats": [],
   "team_a": 5,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 4,
@@ -55295,7 +55663,7 @@
   "started": false,
   "stats": [],
   "team_a": 14,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 4,
@@ -55336,7 +55704,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 7,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55355,7 +55723,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 16,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -55390,7 +55758,7 @@
   "started": false,
   "stats": [],
   "team_a": 13,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 3,
@@ -55485,7 +55853,7 @@
   "started": false,
   "stats": [],
   "team_a": 1,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 4,
@@ -55526,7 +55894,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 17,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -55564,7 +55932,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 12,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55580,7 +55948,7 @@
   "started": false,
   "stats": [],
   "team_a": 9,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -55602,7 +55970,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 5,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -55675,7 +56043,7 @@
   "started": false,
   "stats": [],
   "team_a": 10,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 2,
@@ -55697,7 +56065,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 20,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55713,7 +56081,7 @@
   "started": false,
   "stats": [],
   "team_a": 2,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -55827,10 +56195,10 @@
   "started": false,
   "stats": [],
   "team_a": 11,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55868,7 +56236,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 8,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -55884,7 +56252,7 @@
   "started": false,
   "stats": [],
   "team_a": 19,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -55922,7 +56290,7 @@
   "started": false,
   "stats": [],
   "team_a": 15,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 4,
@@ -55998,7 +56366,7 @@
   "started": false,
   "stats": [],
   "team_a": 1,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 4,
@@ -56039,7 +56407,7 @@
   "team_a_difficulty": 5,
   "team_a_score": null,
   "team_h": 15,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -56077,7 +56445,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 2,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -56093,7 +56461,7 @@
   "started": false,
   "stats": [],
   "team_a": 12,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 2,
@@ -56150,7 +56518,7 @@
   "started": false,
   "stats": [],
   "team_a": 2,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -56172,7 +56540,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 12,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -56264,7 +56632,7 @@
   "started": false,
   "stats": [],
   "team_a": 3,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -56321,10 +56689,10 @@
   "started": false,
   "stats": [],
   "team_a": 6,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -56400,7 +56768,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 6,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -56416,7 +56784,7 @@
   "started": false,
   "stats": [],
   "team_a": 10,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 2,
@@ -56454,7 +56822,7 @@
   "started": false,
   "stats": [],
   "team_a": 8,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 2,
@@ -56514,7 +56882,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 4,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -56552,7 +56920,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 5,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -56606,7 +56974,7 @@
   "started": false,
   "stats": [],
   "team_a": 15,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 4,
@@ -56644,7 +57012,7 @@
   "started": false,
   "stats": [],
   "team_a": 3,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -56666,7 +57034,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 16,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -56682,7 +57050,7 @@
   "started": false,
   "stats": [],
   "team_a": 4,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -56796,10 +57164,10 @@
   "started": false,
   "stats": [],
   "team_a": 18,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -56815,7 +57183,7 @@
   "started": false,
   "stats": [],
   "team_a": 20,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 2,
@@ -56875,7 +57243,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 17,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -56929,7 +57297,7 @@
   "started": false,
   "stats": [],
   "team_a": 8,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 2,
@@ -57005,7 +57373,7 @@
   "started": false,
   "stats": [],
   "team_a": 2,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 3,
@@ -57027,7 +57395,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 14,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -57062,10 +57430,10 @@
   "started": false,
   "stats": [],
   "team_a": 16,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57103,7 +57471,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 2,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -57160,7 +57528,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 9,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57176,7 +57544,7 @@
   "started": false,
   "stats": [],
   "team_a": 13,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -57195,7 +57563,7 @@
   "started": false,
   "stats": [],
   "team_a": 15,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 4,
@@ -57309,7 +57677,7 @@
   "started": false,
   "stats": [],
   "team_a": 19,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -57385,10 +57753,10 @@
   "started": false,
   "stats": [],
   "team_a": 11,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -57442,7 +57810,7 @@
   "started": false,
   "stats": [],
   "team_a": 17,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -57464,7 +57832,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 20,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57483,7 +57851,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 2,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -57499,7 +57867,7 @@
   "started": false,
   "stats": [],
   "team_a": 17,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 3,
@@ -57575,7 +57943,7 @@
   "started": false,
   "stats": [],
   "team_a": 5,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 4,
@@ -57635,7 +58003,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 19,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57746,7 +58114,7 @@
   "started": false,
   "stats": [],
   "team_a": 14,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 4,
@@ -57765,10 +58133,10 @@
   "started": false,
   "stats": [],
   "team_a": 6,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -57806,7 +58174,7 @@
   "team_a_difficulty": 5,
   "team_a_score": null,
   "team_h": 15,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57841,7 +58209,7 @@
   "started": false,
   "stats": [],
   "team_a": 2,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 3,
@@ -57879,7 +58247,7 @@
   "started": false,
   "stats": [],
   "team_a": 15,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 4,
@@ -57955,10 +58323,10 @@
   "started": false,
   "stats": [],
   "team_a": 18,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -57996,7 +58364,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 16,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58091,7 +58459,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 5,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58126,7 +58494,7 @@
   "started": false,
   "stats": [],
   "team_a": 20,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 2,
@@ -58145,7 +58513,7 @@
   "started": false,
   "stats": [],
   "team_a": 7,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 2,
@@ -58167,7 +58535,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 12,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -58221,7 +58589,7 @@
   "started": false,
   "stats": [],
   "team_a": 14,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 4,
@@ -58259,7 +58627,7 @@
   "started": false,
   "stats": [],
   "team_a": 1,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
   "team_h_difficulty": 4,
@@ -58335,7 +58703,7 @@
   "started": false,
   "stats": [],
   "team_a": 14,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 4,
@@ -58392,7 +58760,7 @@
   "started": false,
   "stats": [],
   "team_a": 20,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 2,
@@ -58414,7 +58782,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 19,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58452,7 +58820,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 5,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -58471,7 +58839,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 7,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -58506,7 +58874,7 @@
   "started": false,
   "stats": [],
   "team_a": 9,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 3,
@@ -58525,7 +58893,7 @@
   "started": false,
   "stats": [],
   "team_a": 3,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 3,
@@ -58566,7 +58934,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 14,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58620,10 +58988,10 @@
   "started": false,
   "stats": [],
   "team_a": 16,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -58680,7 +59048,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 9,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58696,7 +59064,7 @@
   "started": false,
   "stats": [],
   "team_a": 12,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 2,
@@ -58715,7 +59083,7 @@
   "started": false,
   "stats": [],
   "team_a": 1,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 4,
@@ -58772,7 +59140,7 @@
   "started": false,
   "stats": [],
   "team_a": 8,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 2,
@@ -58794,7 +59162,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 19,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -58813,7 +59181,7 @@
   "team_a_difficulty": 5,
   "team_a_score": null,
   "team_h": 1,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -58905,7 +59273,7 @@
   "started": false,
   "stats": [],
   "team_a": 10,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 2,
@@ -59000,10 +59368,10 @@
   "started": false,
   "stats": [],
   "team_a": 6,
-  "team_a_difficulty": 4,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 3,
-  "team_h_difficulty": 4,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -59022,7 +59390,7 @@
   "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 4,
-  "team_h_difficulty": 2,
+  "team_h_difficulty": 3,
   "team_h_score": null
  },
  {
@@ -59076,7 +59444,7 @@
   "started": false,
   "stats": [],
   "team_a": 7,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 10,
   "team_h_difficulty": 2,
@@ -59095,7 +59463,7 @@
   "started": false,
   "stats": [],
   "team_a": 20,
-  "team_a_difficulty": 3,
+  "team_a_difficulty": 4,
   "team_a_score": null,
   "team_h": 13,
   "team_h_difficulty": 2,
@@ -59152,7 +59520,7 @@
   "started": false,
   "stats": [],
   "team_a": 12,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 18,
   "team_h_difficulty": 2,
@@ -59174,7 +59542,7 @@
   "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 19,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -59250,7 +59618,7 @@
   "team_a_difficulty": 2,
   "team_a_score": null,
   "team_h": 7,
-  "team_h_difficulty": 3,
+  "team_h_difficulty": 2,
   "team_h_score": null
  },
  {
@@ -59285,7 +59653,7 @@
   "started": false,
   "stats": [],
   "team_a": 17,
-  "team_a_difficulty": 2,
+  "team_a_difficulty": 3,
   "team_a_score": null,
   "team_h": 11,
   "team_h_difficulty": 3,

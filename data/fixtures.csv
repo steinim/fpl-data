@@ -143,11 +143,11 @@ id,event,kickoff_time,home,away,home_score,away_score,finished,fdr_home,fdr_away
 147,15,2026-12-12T15:00:00Z,Ipswich Town,Newcastle,0,3,False,3,2
 148,15,2026-12-12T15:00:00Z,Liverpool,Leeds,0,0,False,3,4
 149,15,2026-12-12T17:30:00Z,Man City,Chelsea,3,3,False,4,5
-141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,1,1,False,3,5
-142,15,2026-12-13T14:00:00Z,Brighton,Everton,1,0,False,3,4
-150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,1,1,False,3,3
-143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,,,False,3,2
-144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,,,False,3,2
+141,15,2026-12-13T14:00:00Z,Arsenal,Bournemouth,4,1,False,3,5
+142,15,2026-12-13T14:00:00Z,Brighton,Everton,2,1,False,3,4
+150,15,2026-12-13T14:00:00Z,Sunderland,Nott'm Forest,2,2,False,3,3
+143,15,2026-12-13T16:30:00Z,Coventry City,Aston Villa,0,6,False,3,2
+144,15,2026-12-13T19:00:00Z,Crystal Palace,Man Utd,2,1,False,3,2
 146,15,2026-12-14T20:00:00Z,Hull City,Spurs,,,False,3,2
 153,16,2026-12-19T12:30:00Z,Brentford,Newcastle,,,False,3,4
 152,16,2026-12-19T15:00:00Z,Bournemouth,Coventry City,,,False,2,4

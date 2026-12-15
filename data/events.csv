@@ -13,7 +13,7 @@ id,name,deadline_time,finished,data_checked,is_current,is_next,average_entry_sco
 12,Gameweek 12,2026-11-27T18:30:00Z,True,True,False,False,46,115,411,"[{""chip_name"": ""bboost"", ""num_played"": 162089}, {""chip_name"": ""freehit"", ""num_played"": 218874}, {""chip_name"": ""wildcard"", ""num_played"": 128733}, {""chip_name"": ""3xc"", ""num_played"": 63490}]"
 13,Gameweek 13,2026-12-01T18:30:00Z,True,True,False,False,43,111,411,"[{""chip_name"": ""bboost"", ""num_played"": 185154}, {""chip_name"": ""freehit"", ""num_played"": 114323}, {""chip_name"": ""wildcard"", ""num_played"": 78568}, {""chip_name"": ""3xc"", ""num_played"": 107658}]"
 14,Gameweek 14,2026-12-05T11:00:00Z,True,True,False,False,48,122,411,"[{""chip_name"": ""bboost"", ""num_played"": 211196}, {""chip_name"": ""freehit"", ""num_played"": 238783}, {""chip_name"": ""wildcard"", ""num_played"": 84995}, {""chip_name"": ""3xc"", ""num_played"": 93306}]"
-15,Gameweek 15,2026-12-12T13:30:00Z,False,False,True,False,52,145,411,"[{""chip_name"": ""bboost"", ""num_played"": 228505}, {""chip_name"": ""freehit"", ""num_played"": 203952}, {""chip_name"": ""wildcard"", ""num_played"": 91642}, {""chip_name"": ""3xc"", ""num_played"": 100004}]"
+15,Gameweek 15,2026-12-12T13:30:00Z,True,True,True,False,55,145,411,"[{""chip_name"": ""bboost"", ""num_played"": 228505}, {""chip_name"": ""freehit"", ""num_played"": 203952}, {""chip_name"": ""wildcard"", ""num_played"": 91642}, {""chip_name"": ""3xc"", ""num_played"": 100004}]"
 16,Gameweek 16,2026-12-19T11:00:00Z,False,False,False,True,0,,,[]
 17,Gameweek 17,2026-12-26T11:00:00Z,False,False,False,False,0,,,[]
 18,Gameweek 18,2026-12-29T18:00:00Z,False,False,False,False,0,,,[]

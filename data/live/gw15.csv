@@ -472,7 +472,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 352,Woodman,Liverpool,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 353,Pecsi,Liverpool,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 354,Jaros,Liverpool,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
-355,Davies,Liverpool,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
+355,Davies,Liverpool,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 356,Virgil,Liverpool,DEF,6.5,0,0,0,0,0,0,0,0,0,0,0,0
 357,Frimpong,Liverpool,DEF,5.1,10,0,0,0,0,0,0,0,4,1,0,0
 360,Bradley,Liverpool,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -632,7 +632,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 622,Braithwaite,Man City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 623,Bentley,Coventry City,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 624,Cozier-Duberry,Brighton,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-625,Cairns,Leeds,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
+625,Cairns,Leeds,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 627,Barcola,Liverpool,MID,8.0,0,0,0,0,0,0,0,0,0,0,0,0
 628,Allan,Man City,MID,6.0,0,0,0,0,0,0,0,0,0,0,0,0
 629,Zetterer,Leeds,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0

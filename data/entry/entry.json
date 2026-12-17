@@ -574,9 +574,9 @@
       "last_rank": 288566,
       "league_id": 431170,
       "phase": 1,
-      "rank": 434095,
+      "rank": 434133,
       "rank_count": 3008342,
-      "rank_sort": 434589,
+      "rank_sort": 434627,
       "total": 880
      },
      {
@@ -585,9 +585,9 @@
       "last_rank": 85030,
       "league_id": 431170,
       "phase": 6,
-      "rank": 514609,
+      "rank": 514678,
       "rank_count": 3008342,
-      "rank_sort": 517301,
+      "rank_sort": 517370,
       "total": 170
      }
     ],
@@ -601,7 +601,7 @@
     "entry_can_leave": false,
     "entry_last_rank": 288566,
     "entry_percentile_rank": 15,
-    "entry_rank": 434095,
+    "entry_rank": 434133,
     "featured_entry_ids": [],
     "has_cup": false,
     "id": 431170,
@@ -811,7 +811,7 @@
  "player_region_name": "Norway",
  "started_event": 1,
  "summary_event_points": 48,
- "summary_event_rank": 7725777,
+ "summary_event_rank": 7725772,
  "summary_overall_points": 880,
  "summary_overall_rank": 1414464,
  "years_active": 6

@@ -1,6 +1,6 @@
 id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,saves,defensive_contribution,bonus,bps,yellow_cards,red_cards,total_points
 166,N.Jackson,Aston Villa,FWD,7.1,90,3,1,1,0,0,1,3,94,0,0,20
-15,Ødegaard,Arsenal,MID,6.6,90,2,0,0,1,0,6,3,61,0,0,15
+15,Ødegaard,Arsenal,MID,6.7,90,2,0,0,1,0,6,3,61,0,0,15
 52,Alysson,Aston Villa,MID,5.0,15,2,0,0,0,0,0,2,40,0,0,13
 223,Mateta,Crystal Palace,FWD,6.4,90,2,0,0,1,0,5,3,55,0,0,13
 483,Ndoye,Nott'm Forest,MID,5.4,69,1,1,0,2,0,4,3,44,0,0,13
@@ -145,7 +145,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 263,Kevin,Fulham,MID,5.1,76,0,0,0,2,0,7,0,10,0,0,2
 265,Berge,Fulham,MID,4.8,90,0,0,0,2,0,8,0,18,0,0,2
 271,Muniz,Fulham,FWD,5.3,90,0,0,0,2,0,0,0,9,0,0,2
-315,Fatawu,Ipswich Town,MID,5.4,90,0,0,0,3,0,5,0,12,0,0,2
+315,Fatawu,Ipswich Town,MID,5.3,90,0,0,0,3,0,5,0,12,0,0,2
 339,Longstaff,Leeds,MID,4.8,90,0,0,1,0,0,7,0,9,1,0,2
 346,Calvert-Lewin,Leeds,FWD,6.4,90,0,0,1,0,0,3,0,7,0,0,2
 379,Isak,Liverpool,FWD,9.3,79,0,0,1,0,0,3,0,10,0,0,2
@@ -447,7 +447,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 312,Taylor,Ipswich Town,MID,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 314,Ogbene,Ipswich Town,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 317,Hirst,Ipswich Town,FWD,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-318,Philogene,Ipswich Town,MID,5.4,0,0,0,0,0,0,0,0,0,0,0,0
+318,Philogene,Ipswich Town,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
 319,Szmodics,Ipswich Town,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 320,Akpom,Ipswich Town,FWD,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 321,Walle Egeli,Ipswich Town,FWD,4.3,0,0,0,0,0,0,0,0,0,0,0,0
@@ -644,7 +644,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 644,Timber,Crystal Palace,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 645,Mouzakitis,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 648,Bahoya,Leeds,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
-649,Maitland-Niles,Everton,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
+649,Maitland-Niles,Everton,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 651,J.Angulo,Sunderland,FWD,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 652,Azeez,Brighton,MID,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 653,Samba,Man City,MID,4.4,0,0,0,0,0,0,0,0,0,0,0,0

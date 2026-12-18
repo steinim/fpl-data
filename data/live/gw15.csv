@@ -209,7 +209,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 266,Cairney,Fulham,MID,4.9,23,0,0,0,0,0,1,0,8,0,0,1
 267,Lukić,Ipswich Town,MID,4.9,45,0,0,0,3,0,6,0,4,0,0,1
 286,Belloumi,Hull City,MID,5.1,22,0,0,0,0,0,4,0,9,0,0,1
-305,Davis,Ipswich Town,DEF,4.0,90,0,0,0,3,0,3,0,-1,0,0,1
+305,Davis,Ipswich Town,DEF,3.9,90,0,0,0,3,0,3,0,-1,0,0,1
 306,Greaves,Ipswich Town,DEF,3.8,90,0,0,0,3,0,8,0,4,0,0,1
 309,Núñez,Ipswich Town,MID,4.7,2,0,0,0,0,0,0,0,4,0,0,1
 310,Matusiwa,Ipswich Town,MID,4.9,45,0,0,0,0,0,3,0,8,0,0,1
@@ -387,7 +387,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 204,Mitchell,Crystal Palace,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 205,Sosa,Crystal Palace,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 206,Chadi Riad,Crystal Palace,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
-208,Sarr,Crystal Palace,MID,6.2,0,0,0,0,0,0,0,0,0,0,0,0
+208,Sarr,Crystal Palace,MID,6.1,0,0,0,0,0,0,0,0,0,0,0,0
 212,Hughes,Crystal Palace,MID,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 215,Devenny,Crystal Palace,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 216,Esse,Crystal Palace,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0

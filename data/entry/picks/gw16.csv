@@ -7,7 +7,7 @@ slot,web_name,team,pos,multiplier,captain,vice,minutes,raw_points,effective_poin
 6,Gibbs-White,Nott'm Forest,MID,1,False,True,0,0,0,0,0
 7,Barnes,Newcastle,MID,1,False,False,90,18,18,67,3
 8,Tavernier,Bournemouth,MID,1,False,False,80,3,3,16,0
-9,Isak,Liverpool,FWD,1,False,False,76,2,2,9,0
+9,Isak,Liverpool,FWD,1,False,False,76,2,2,6,0
 10,Barry,Everton,FWD,1,False,False,0,0,0,0,0
 11,Haaland,Man City,FWD,2,True,False,90,13,26,61,3
 12,Trafford,Leeds,GKP,1,False,False,90,6,6,25,0

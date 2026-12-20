@@ -22,7 +22,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 331,Gudmundsson,Leeds,DEF,4.5,61,0,0,1,0,0,2,0,20,0,0,6
 332,Justin,Leeds,DEF,4.6,61,0,0,1,0,0,4,0,25,0,0,6
 334,Muharemović,Leeds,DEF,5.4,90,0,0,1,0,0,5,0,23,0,0,6
-366,Wirtz,Liverpool,MID,8.1,90,0,1,0,1,0,7,1,25,0,0,6
+366,Wirtz,Liverpool,MID,8.1,90,0,1,0,1,0,7,1,28,0,0,6
 385,Trafford,Leeds,GKP,5.2,90,0,0,1,0,2,0,0,25,0,0,6
 456,J.Ramsey,Newcastle,MID,4.8,90,0,1,0,1,0,10,2,33,1,0,6
 60,Hill,Bournemouth,DEF,5.9,90,0,1,0,1,0,4,0,21,0,0,5
@@ -55,7 +55,6 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 399,Cherki,Man City,MID,7.5,83,0,0,1,0,0,4,0,21,0,0,3
 400,Doku,Man City,MID,7.4,90,0,0,0,1,0,11,1,29,0,0,3
 448,Burn,Newcastle,DEF,4.8,58,0,0,0,1,0,13,0,3,0,0,3
-455,Tonali,Spurs,MID,5.2,90,0,0,0,2,0,3,1,25,0,0,3
 503,Van de Ven,Spurs,DEF,5.0,90,0,0,0,2,0,11,0,10,0,0,3
 525,Fernandes,Spurs,MID,5.5,90,0,0,0,2,0,14,0,17,1,0,3
 586,Mendy,Hull City,DEF,4.1,90,0,0,0,2,0,10,0,3,0,0,3
@@ -80,11 +79,12 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 338,Ampadu,Leeds,MID,5.3,90,0,0,1,0,0,7,0,13,1,0,2
 339,Longstaff,Leeds,MID,4.8,90,0,0,1,0,0,4,0,9,1,0,2
 368,Szoboszlai,Liverpool,MID,6.9,77,0,0,0,1,0,4,0,15,0,0,2
-379,Isak,Liverpool,FWD,9.2,76,0,0,0,1,0,1,0,9,0,0,2
+379,Isak,Liverpool,FWD,9.2,76,0,0,0,1,0,1,0,6,0,0,2
 388,Guéhi,Man City,DEF,5.9,90,0,0,0,1,0,5,0,14,0,0,2
 393,Khusanov,Man City,DEF,5.3,90,0,0,0,1,0,9,0,14,0,0,2
 445,Thiaw,Newcastle,DEF,4.9,90,0,0,0,1,0,6,0,7,0,0,2
-496,Kinsky,Spurs,GKP,4.5,90,0,0,0,2,5,0,0,21,0,0,2
+455,Tonali,Spurs,MID,5.2,90,0,0,0,2,0,3,0,25,0,0,2
+496,Kinsky,Spurs,GKP,4.5,90,0,0,0,2,5,0,0,22,0,0,2
 502,Robertson,Spurs,DEF,4.3,70,0,0,0,1,0,6,0,11,0,0,2
 526,Solanke,Spurs,FWD,5.8,88,0,0,0,2,0,4,0,2,0,0,2
 565,M.Sangaré,Brentford,MID,5.2,62,0,0,0,4,0,4,0,10,0,0,2

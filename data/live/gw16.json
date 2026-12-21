@@ -4269,7 +4269,7 @@
    "stats": {
     "assists": 0,
     "bonus": 0,
-    "bps": 0,
+    "bps": 2,
     "can_auto_sub_in": true,
     "can_auto_sub_out": false,
     "clean_sheets": 0,

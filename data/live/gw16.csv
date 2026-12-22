@@ -21,7 +21,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 26,Havertz,Arsenal,FWD,7.4,90,1,0,0,2,0,4,2,38,0,0,8
 34,Pau,Aston Villa,DEF,4.4,90,0,0,1,0,0,11,0,29,0,0,8
 36,Maatsen,Aston Villa,DEF,4.4,90,0,0,1,0,0,10,0,26,0,0,8
-109,Verbruggen,Brighton,GKP,4.9,90,0,0,1,0,4,0,1,41,0,0,8
+109,Verbruggen,Brighton,GKP,5.0,90,0,0,1,0,4,0,1,41,0,0,8
 124,Groß,Brighton,MID,6.4,90,1,0,1,0,0,2,0,37,0,0,8
 185,Sakamoto,Coventry City,MID,4.8,26,1,0,0,0,0,4,2,24,0,0,8
 534,Hume,Sunderland,DEF,4.1,90,0,2,0,2,0,3,1,28,0,0,8
@@ -85,8 +85,8 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 571,Florentino,Ipswich Town,MID,4.8,79,0,0,0,3,0,14,0,13,0,0,4
 656,Mfuni,Coventry City,DEF,4.0,90,0,0,0,1,0,10,0,12,0,0,4
 4,Gabriel,Arsenal,DEF,8.3,90,0,1,0,2,0,9,0,10,1,0,3
-47,Kamara,Aston Villa,MID,5.0,90,0,0,1,0,0,8,0,7,0,0,3
-68,Tavernier,Bournemouth,MID,6.9,80,0,0,1,0,0,4,0,16,0,0,3
+47,Kamara,Aston Villa,MID,4.9,90,0,0,1,0,0,8,0,7,0,0,3
+68,Tavernier,Bournemouth,MID,6.8,80,0,0,1,0,0,4,0,16,0,0,3
 77,Adli,Bournemouth,MID,4.8,64,0,0,1,0,0,4,0,14,0,0,3
 112,Van Hecke,Spurs,DEF,5.2,90,0,0,0,2,0,12,0,16,0,0,3
 153,Disasi,Crystal Palace,DEF,4.4,90,0,0,0,2,0,14,0,10,0,0,3
@@ -292,7 +292,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 3,Meslier,Arsenal,GKP,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 6,Saliba,Arsenal,DEF,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 7,Lewis-Skelly,Arsenal,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
-8,Calafiori,Arsenal,DEF,5.6,0,0,0,0,0,0,0,0,0,0,0,0
+8,Calafiori,Arsenal,DEF,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 11,Mosquera,Arsenal,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 12,Saka,Arsenal,MID,9.4,0,0,0,0,0,0,0,0,0,0,0,0
 18,Martinelli,Arsenal,MID,6.3,0,0,0,0,0,0,0,0,0,0,0,0
@@ -623,7 +623,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 602,Humphreys,Ipswich Town,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 603,Lienou,Leeds,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 604,Cresswell,Leeds,MID,4.4,0,0,0,0,0,0,0,0,0,0,0,0
-605,Yalcouyé,Brighton,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
+605,Yalcouyé,Brighton,MID,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 606,Rowe,Aston Villa,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 607,Lynch,Aston Villa,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 608,Jebbison,Bournemouth,FWD,4.9,0,0,0,0,0,0,0,0,0,0,0,0

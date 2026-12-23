@@ -1,7 +1,7 @@
 id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,saves,defensive_contribution,bonus,bps,yellow_cards,red_cards,total_points
-453,Barnes,Newcastle,MID,6.5,90,2,1,0,1,0,7,3,67,0,0,18
+453,Barnes,Newcastle,MID,6.6,90,2,1,0,1,0,7,3,67,0,0,18
 127,Gomez,Brighton,MID,5.0,79,2,0,1,0,0,8,3,64,0,0,16
-52,Alysson,Aston Villa,MID,5.0,72,2,0,1,0,0,2,3,45,1,0,15
+52,Alysson,Aston Villa,MID,5.1,72,2,0,1,0,0,2,3,45,1,0,15
 367,Gakpo,Liverpool,MID,7.0,87,2,0,0,1,0,6,3,60,0,0,15
 426,B.Fernandes,Man Utd,MID,11.7,90,2,0,0,3,0,4,3,52,0,0,15
 115,De Cuyper,Brighton,DEF,5.8,86,0,2,1,0,0,3,2,51,0,0,14
@@ -18,7 +18,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 501,Danso,Sunderland,DEF,5.0,90,1,0,0,2,0,14,0,23,0,0,9
 515,Maddison,Spurs,MID,6.2,90,1,0,0,2,0,7,2,37,0,0,9
 10,White,Arsenal,DEF,5.2,74,0,2,0,2,0,4,1,29,0,0,8
-26,Havertz,Arsenal,FWD,7.4,90,1,0,0,2,0,4,2,38,0,0,8
+26,Havertz,Arsenal,FWD,7.5,90,1,0,0,2,0,4,2,38,0,0,8
 34,Pau,Aston Villa,DEF,4.4,90,0,0,1,0,0,12,0,30,0,0,8
 36,Maatsen,Aston Villa,DEF,4.4,90,0,0,1,0,0,11,0,27,0,0,8
 109,Verbruggen,Brighton,GKP,5.0,90,0,0,1,0,4,0,1,41,0,0,8
@@ -26,7 +26,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 185,Sakamoto,Coventry City,MID,4.8,26,1,0,0,0,0,4,2,24,0,0,8
 534,Hume,Sunderland,DEF,4.1,90,0,2,0,2,0,3,1,28,0,0,8
 9,Hincapie,Arsenal,DEF,5.2,90,1,0,0,2,0,7,0,24,0,0,7
-95,O.Dango,Brentford,MID,6.3,62,1,0,0,4,0,6,0,30,0,0,7
+95,O.Dango,Brentford,MID,6.4,62,1,0,0,4,0,6,0,30,0,0,7
 188,Torp,Coventry City,MID,5.2,80,0,0,0,1,0,12,3,25,0,0,7
 239,Garner,Everton,MID,6.0,90,0,1,0,2,0,13,1,28,1,0,7
 250,Leno,Fulham,GKP,4.5,90,0,0,0,3,4,0,0,19,0,0,7
@@ -49,7 +49,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 328,Struijk,Brighton,DEF,4.9,90,0,0,1,0,0,8,0,23,0,0,6
 331,Gudmundsson,Leeds,DEF,4.5,61,0,0,1,0,0,2,0,20,0,0,6
 332,Justin,Leeds,DEF,4.6,61,0,0,1,0,0,4,0,25,0,0,6
-334,Muharemović,Leeds,DEF,5.4,90,0,0,1,0,0,5,0,23,0,0,6
+334,Muharemović,Leeds,DEF,5.5,90,0,0,1,0,0,5,0,23,0,0,6
 366,Wirtz,Liverpool,MID,8.1,90,0,1,0,1,0,7,1,28,0,0,6
 385,Trafford,Leeds,GKP,5.2,90,0,0,1,0,2,0,0,25,0,0,6
 456,J.Ramsey,Newcastle,MID,4.8,90,0,1,0,1,0,10,2,33,1,0,6
@@ -57,8 +57,8 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 557,Tzolis,Arsenal,MID,6.0,90,1,0,0,2,0,4,0,26,1,0,6
 630,Harwood-Bellis,Aston Villa,DEF,4.5,90,0,0,1,0,0,6,0,26,0,0,6
 639,Andrés,Brighton,MID,5.5,90,0,1,1,0,0,7,0,25,0,0,6
-60,Hill,Bournemouth,DEF,5.9,90,0,1,0,1,0,4,0,21,0,0,5
-106,Thiago,Brentford,FWD,7.8,80,0,1,0,4,0,4,0,15,0,0,5
+60,Hill,Bournemouth,DEF,6.0,90,0,1,0,1,0,4,0,21,0,0,5
+106,Thiago,Brentford,FWD,7.9,80,0,1,0,4,0,4,0,15,0,0,5
 211,Yeremy,Crystal Palace,MID,5.5,79,0,1,0,1,0,4,0,22,0,0,5
 390,Rúben,Man City,DEF,5.4,82,0,0,1,0,0,5,0,27,1,0,5
 391,Gvardiol,Man City,DEF,5.5,90,0,1,0,1,0,2,0,20,0,0,5
@@ -101,7 +101,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 345,Tanaka,Leeds,MID,4.9,61,0,0,1,0,0,7,0,16,0,0,3
 350,A.Becker,Liverpool,GKP,5.5,90,0,0,0,1,6,0,0,17,1,0,3
 362,Jacquet,Liverpool,DEF,5.3,90,0,0,0,1,0,13,0,11,1,0,3
-384,Donnarumma,Man City,GKP,5.4,90,0,0,0,1,3,0,0,9,0,0,3
+384,Donnarumma,Man City,GKP,5.3,90,0,0,0,1,3,0,0,9,0,0,3
 399,Cherki,Man City,MID,7.4,83,0,0,1,0,0,4,0,21,0,0,3
 400,Doku,Man City,MID,7.4,90,0,0,0,1,0,11,1,29,0,0,3
 417,Dalot,Man Utd,DEF,4.6,90,0,0,0,3,0,10,0,-1,0,0,3
@@ -119,7 +119,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 57,Petrović,Bournemouth,GKP,4.5,90,0,0,0,1,2,0,0,11,0,0,2
 61,Truffert,Bournemouth,DEF,5.4,90,0,0,0,1,0,6,0,13,0,0,2
 70,Kluivert,Bournemouth,MID,5.9,90,0,0,0,1,0,4,0,23,0,0,2
-79,Evanilson,Bournemouth,FWD,6.8,64,0,0,1,0,0,4,0,8,0,0,2
+79,Evanilson,Bournemouth,FWD,6.7,64,0,0,1,0,0,4,0,8,0,0,2
 86,Lewis-Potter,Brentford,MID,5.7,62,0,0,0,4,0,4,0,12,0,0,2
 87,Ajer,Brentford,DEF,4.7,90,0,0,0,4,0,12,0,3,0,0,2
 98,Janelt,Brentford,MID,5.0,90,0,0,0,4,0,8,0,14,0,0,2
@@ -130,7 +130,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 156,Neto,Chelsea,MID,6.6,90,0,0,0,2,0,4,0,14,0,0,2
 157,Estêvão,Chelsea,MID,6.3,90,0,0,0,2,0,6,0,26,0,0,2
 161,Lavia,Chelsea,MID,5.0,61,0,0,0,2,0,5,0,20,0,0,2
-166,N.Jackson,Aston Villa,FWD,7.1,87,0,0,1,0,0,5,0,11,0,0,2
+166,N.Jackson,Aston Villa,FWD,7.0,87,0,0,1,0,0,5,0,11,0,0,2
 175,van Ewijk,Coventry City,DEF,3.8,90,0,0,0,1,0,5,0,5,0,0,2
 182,Amenda,Coventry City,DEF,3.8,64,0,0,0,1,0,4,0,3,0,0,2
 183,Rudoni,Coventry City,MID,5.1,63,0,0,0,1,0,4,0,11,0,0,2
@@ -188,7 +188,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 33,Mings,Aston Villa,DEF,4.4,12,0,0,0,0,0,6,0,5,0,0,1
 41,Buendía,Aston Villa,MID,5.7,12,0,0,0,0,0,2,0,2,0,0,1
 42,Guessand,Crystal Palace,MID,5.3,10,0,0,0,1,0,1,0,3,0,0,1
-43,Tielemans,Man Utd,MID,5.6,24,0,0,0,0,0,4,0,4,0,0,1
+43,Tielemans,Man Utd,MID,5.5,24,0,0,0,0,0,4,0,4,0,0,1
 46,Barkley,Aston Villa,MID,4.8,2,0,0,0,0,0,3,0,4,0,0,1
 62,Diakité,Bournemouth,DEF,4.9,24,0,0,0,1,0,2,0,-1,0,0,1
 67,Rayan,Bournemouth,MID,6.3,25,0,0,0,1,0,1,0,4,0,0,1
@@ -201,7 +201,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 102,Yarmoliuk,Brentford,MID,4.6,27,0,0,0,0,0,6,0,10,0,0,1
 104,Onyeka,Coventry City,MID,4.7,45,0,0,0,0,0,6,0,4,0,0,1
 119,Costinha,Brighton,DEF,4.5,3,0,0,0,0,0,1,0,5,0,0,1
-125,Georginio,Brighton,FWD,5.2,10,0,0,0,0,0,1,0,2,0,0,1
+125,Georginio,Brighton,FWD,5.1,10,0,0,0,0,0,1,0,2,0,0,1
 129,Ayari,Brighton,MID,5.3,16,0,0,0,0,0,1,0,3,0,0,1
 144,Gusto,Chelsea,DEF,4.7,61,0,0,0,2,0,6,0,4,0,0,1
 151,Acheampong,Chelsea,DEF,4.5,90,0,0,0,2,0,7,0,12,0,0,1
@@ -342,7 +342,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 107,Furo,Brentford,FWD,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 108,Wilson,Brentford,FWD,5.3,0,0,0,0,0,0,0,0,0,0,0,0
 111,Steele,Brighton,GKP,3.8,0,0,0,0,0,0,0,0,0,0,0,0
-116,Dunk,Brighton,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
+116,Dunk,Brighton,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 117,Coppola,Brighton,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 118,Igor,Brighton,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 120,Svoboda,Brighton,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -387,7 +387,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 184,Grimes,Coventry City,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 186,Mason-Clark,Coventry City,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 187,Eccles,Coventry City,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
-189,Shepherd,Coventry City,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
+189,Shepherd,Coventry City,MID,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 190,Tchaouna,Coventry City,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 191,Borges Rodrigues,Coventry City,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 192,Andrews,Coventry City,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -523,7 +523,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 424,Amass,Man Utd,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 425,Fredricson,Man Utd,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 430,Mount,Man Utd,MID,5.4,45,0,0,0,2,0,6,0,7,1,0,0
-431,Amad,Man Utd,MID,5.7,0,0,0,0,0,0,0,0,0,0,0,0
+431,Amad,Man Utd,MID,5.6,0,0,0,0,0,0,0,0,0,0,0,0
 433,Ugarte,Man Utd,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 434,J.Fletcher,Man Utd,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 436,Collyer,Man Utd,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0

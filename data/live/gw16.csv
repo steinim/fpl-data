@@ -1,6 +1,6 @@
 id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,saves,defensive_contribution,bonus,bps,yellow_cards,red_cards,total_points
 453,Barnes,Newcastle,MID,6.6,90,2,1,0,1,0,7,3,67,0,0,18
-127,Gomez,Brighton,MID,5.0,79,2,0,1,0,0,8,3,64,0,0,16
+127,Gomez,Brighton,MID,5.1,79,2,0,1,0,0,8,3,64,0,0,16
 52,Alysson,Aston Villa,MID,5.1,72,2,0,1,0,0,2,3,45,1,0,15
 367,Gakpo,Liverpool,MID,7.0,87,2,0,0,1,0,6,3,60,0,0,15
 426,B.Fernandes,Man Utd,MID,11.7,90,2,0,0,3,0,4,3,52,0,0,15
@@ -74,7 +74,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 159,Caicedo,Chelsea,MID,5.3,90,0,0,0,2,0,14,0,24,0,0,4
 173,Thomas,Coventry City,DEF,3.9,90,0,0,0,1,0,19,0,10,0,0,4
 201,Muñoz,Nott'm Forest,DEF,5.2,90,0,0,0,1,0,12,0,13,0,0,4
-210,Wharton,Crystal Palace,MID,5.3,90,0,0,0,2,0,12,0,19,0,0,4
+210,Wharton,Crystal Palace,MID,5.2,90,0,0,0,2,0,12,0,19,0,0,4
 372,Mac Allister,Liverpool,MID,5.4,90,0,0,0,1,0,13,0,21,0,0,4
 375,Nyoni,Liverpool,MID,4.8,90,0,0,0,1,0,15,0,15,0,0,4
 418,Maguire,Man Utd,DEF,4.5,90,0,1,0,3,0,2,0,12,0,0,4
@@ -202,7 +202,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 104,Onyeka,Coventry City,MID,4.7,45,0,0,0,0,0,6,0,4,0,0,1
 119,Costinha,Brighton,DEF,4.5,3,0,0,0,0,0,1,0,5,0,0,1
 125,Georginio,Brighton,FWD,5.1,10,0,0,0,0,0,1,0,2,0,0,1
-129,Ayari,Brighton,MID,5.3,16,0,0,0,0,0,1,0,3,0,0,1
+129,Ayari,Brighton,MID,5.2,16,0,0,0,0,0,1,0,3,0,0,1
 144,Gusto,Chelsea,DEF,4.7,61,0,0,0,2,0,6,0,4,0,0,1
 151,Acheampong,Chelsea,DEF,4.5,90,0,0,0,2,0,7,0,12,0,0,1
 154,Palmer,Chelsea,MID,9.5,28,0,0,0,0,0,6,0,9,0,0,1
@@ -380,7 +380,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 174,Kitching,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 176,Dasilva,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 177,Kesler-Hayden,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
-178,Bidwell,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
+178,Bidwell,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 179,Latibeaudiere,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 180,Woolfenden,Coventry City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 181,Brau,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -566,7 +566,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 500,Romero,Spurs,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 505,Spence,Spurs,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 507,Phillips,Spurs,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
-508,Davies,Spurs,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
+508,Davies,Spurs,DEF,3.8,0,0,0,0,0,0,0,0,0,0,0,0
 509,Byfield,Spurs,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 510,Rowswell,Spurs,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 511,Souza,Spurs,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0

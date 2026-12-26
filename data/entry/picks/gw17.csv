@@ -1,16 +1,16 @@
 slot,web_name,team,pos,multiplier,captain,vice,minutes,raw_points,effective_points,bps,bonus
-1,Tzolakis,Hull City,GKP,1,False,False,0,0,0,0,0
+1,Tzolakis,Hull City,GKP,1,False,False,90,4,4,22,0
 2,Thomas,Coventry City,DEF,1,False,False,0,0,0,0,0
-3,De Cuyper,Brighton,DEF,1,False,False,36,1,1,6,0
-4,Silva,Bournemouth,DEF,1,False,False,35,1,1,1,0
-5,Groß,Brighton,MID,1,False,False,36,2,2,9,1
+3,De Cuyper,Brighton,DEF,1,False,False,80,10,10,35,1
+4,Silva,Bournemouth,DEF,1,False,False,90,2,2,10,0
+5,Groß,Brighton,MID,1,False,False,90,3,3,12,0
 6,Gibbs-White,Nott'm Forest,MID,1,False,False,0,0,0,0,0
 7,Barnes,Newcastle,MID,1,False,False,0,0,0,0,0
-8,Tavernier,Bournemouth,MID,1,False,False,35,1,1,6,0
-9,Isak,Liverpool,FWD,1,False,False,0,0,0,0,0
-10,Barry,Everton,FWD,1,False,True,35,1,1,3,0
+8,Tavernier,Bournemouth,MID,1,False,False,90,2,2,18,0
+9,Isak,Liverpool,FWD,1,False,False,90,2,2,8,0
+10,Barry,Everton,FWD,1,False,True,90,2,2,-2,0
 11,Haaland,Man City,FWD,2,True,False,0,0,0,0,0
 12,Trafford,Leeds,GKP,0,False,False,90,2,0,13,0
-13,Muharemović,Leeds,DEF,0,False,False,90,1,0,4,0
+13,Muharemović,Leeds,DEF,0,False,False,90,1,0,5,0
 14,Rudoni,Coventry City,MID,0,False,False,0,0,0,0,0
-15,Justin,Leeds,DEF,0,False,False,90,1,0,5,0
+15,Justin,Leeds,DEF,0,False,False,90,1,0,3,0

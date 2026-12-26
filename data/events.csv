@@ -14,9 +14,9 @@ id,name,deadline_time,finished,data_checked,is_current,is_next,average_entry_sco
 13,Gameweek 13,2026-12-01T18:30:00Z,True,True,False,False,43,111,411,"[{""chip_name"": ""bboost"", ""num_played"": 185154}, {""chip_name"": ""freehit"", ""num_played"": 114323}, {""chip_name"": ""wildcard"", ""num_played"": 78568}, {""chip_name"": ""3xc"", ""num_played"": 107658}]"
 14,Gameweek 14,2026-12-05T11:00:00Z,True,True,False,False,48,122,411,"[{""chip_name"": ""bboost"", ""num_played"": 211196}, {""chip_name"": ""freehit"", ""num_played"": 238783}, {""chip_name"": ""wildcard"", ""num_played"": 84995}, {""chip_name"": ""3xc"", ""num_played"": 93306}]"
 15,Gameweek 15,2026-12-12T13:30:00Z,True,True,False,False,55,145,411,"[{""chip_name"": ""bboost"", ""num_played"": 228505}, {""chip_name"": ""freehit"", ""num_played"": 203952}, {""chip_name"": ""wildcard"", ""num_played"": 91642}, {""chip_name"": ""3xc"", ""num_played"": 100004}]"
-16,Gameweek 16,2026-12-19T11:00:00Z,True,True,True,False,68,155,411,"[{""chip_name"": ""bboost"", ""num_played"": 374590}, {""chip_name"": ""freehit"", ""num_played"": 165107}, {""chip_name"": ""wildcard"", ""num_played"": 109706}, {""chip_name"": ""3xc"", ""num_played"": 574561}]"
-17,Gameweek 17,2026-12-26T11:00:00Z,False,False,False,True,0,,,"[{""chip_name"": ""bboost"", ""num_played"": 89388}, {""chip_name"": ""freehit"", ""num_played"": 55470}, {""chip_name"": ""wildcard"", ""num_played"": 41119}, {""chip_name"": ""3xc"", ""num_played"": 46584}]"
-18,Gameweek 18,2026-12-29T18:00:00Z,False,False,False,False,0,,,[]
+16,Gameweek 16,2026-12-19T11:00:00Z,True,True,False,False,68,155,411,"[{""chip_name"": ""bboost"", ""num_played"": 374590}, {""chip_name"": ""freehit"", ""num_played"": 165107}, {""chip_name"": ""wildcard"", ""num_played"": 109706}, {""chip_name"": ""3xc"", ""num_played"": 574561}]"
+17,Gameweek 17,2026-12-26T11:00:00Z,False,False,True,False,0,,411,"[{""chip_name"": ""bboost"", ""num_played"": 412125}, {""chip_name"": ""freehit"", ""num_played"": 308430}, {""chip_name"": ""wildcard"", ""num_played"": 202579}, {""chip_name"": ""3xc"", ""num_played"": 225092}]"
+18,Gameweek 18,2026-12-29T18:00:00Z,False,False,False,True,0,,,[]
 19,Gameweek 19,2027-01-01T18:30:00Z,False,False,False,False,0,,,[]
 20,Gameweek 20,2027-01-05T18:00:00Z,False,False,False,False,0,,,[]
 21,Gameweek 21,2027-01-16T11:00:00Z,False,False,False,False,0,,,[]

@@ -57,7 +57,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 375,Nyoni,Liverpool,MID,4.8,90,0,0,0,1,0,12,0,15,0,0,4
 405,N.Gonzalez,Newcastle,MID,5.5,72,0,0,0,2,0,12,0,19,0,0,4
 459,L.Miley,Newcastle,MID,5.5,90,0,0,0,2,0,15,0,13,0,0,4
-481,Anderson,Man City,MID,6.2,90,0,0,0,1,0,12,0,17,0,0,4
+481,Anderson,Man City,MID,6.2,90,0,0,0,1,0,12,0,20,0,0,4
 572,Tzolakis,Hull City,GKP,4.7,90,0,0,0,1,6,0,0,22,0,0,4
 41,Buendía,Aston Villa,MID,5.6,65,0,0,1,0,0,2,0,16,0,0,3
 45,McGinn,Aston Villa,MID,5.3,90,0,0,1,0,0,5,0,13,0,0,3
@@ -113,9 +113,9 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 379,Isak,Liverpool,FWD,9.1,90,0,0,0,1,0,7,0,8,0,0,2
 385,Trafford,Leeds,GKP,5.2,90,0,0,0,2,5,0,0,13,0,0,2
 388,Guéhi,Man City,DEF,5.8,90,0,0,0,1,0,5,0,11,0,0,2
-390,Rúben,Man City,DEF,5.4,90,0,0,0,1,0,2,0,9,0,0,2
+390,Rúben,Man City,DEF,5.4,90,0,0,0,1,0,2,0,6,0,0,2
 393,Khusanov,Man City,DEF,5.3,90,0,0,0,1,0,8,0,13,0,0,2
-397,Semenyo,Man City,MID,8.1,62,0,0,0,1,0,3,0,5,0,0,2
+397,Semenyo,Man City,MID,8.1,62,0,0,0,1,0,3,0,8,0,0,2
 453,Barnes,Newcastle,MID,6.6,84,0,0,0,2,0,6,0,21,0,0,2
 455,Tonali,Spurs,MID,5.1,90,0,0,1,0,0,10,0,16,1,0,2
 456,J.Ramsey,Newcastle,MID,4.8,90,0,0,0,2,0,6,0,15,0,0,2
@@ -123,7 +123,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 526,Solanke,Spurs,FWD,5.8,90,0,0,1,0,0,4,0,11,0,0,2
 566,Silva,Bournemouth,DEF,5.3,90,0,0,0,1,0,5,0,9,0,0,2
 567,Horníček,Newcastle,GKP,5.0,90,0,0,0,2,3,0,0,8,0,0,2
-616,Bouaddi,Man City,MID,5.5,90,0,0,0,1,0,10,0,14,0,0,2
+616,Bouaddi,Man City,MID,5.5,90,0,0,0,1,0,9,0,14,0,0,2
 626,Zepa,Fulham,MID,4.4,61,0,0,0,3,0,3,0,6,0,0,2
 632,Ansah,Hull City,FWD,4.9,71,0,0,0,1,0,3,0,7,0,0,2
 634,Fernandez-Pardo,Newcastle,FWD,5.8,90,0,0,0,2,0,2,0,3,0,0,2
@@ -478,7 +478,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 395,Lewis,Man City,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 396,Vitor Reis,Man City,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 398,Foden,Man City,MID,6.7,0,0,0,0,0,0,0,0,0,0,0,0
-399,Cherki,Man City,MID,7.4,9,0,0,0,0,0,4,0,1,1,0,0
+399,Cherki,Man City,MID,7.4,9,0,0,0,0,0,4,0,4,1,0,0
 401,Marmoush,Spurs,FWD,7.0,0,0,0,0,0,0,0,0,0,0,0,0
 402,Rodrigo,Man City,MID,6.5,0,0,0,0,0,0,0,0,0,0,0,0
 403,Sávio,Spurs,MID,6.4,0,0,0,0,0,0,0,0,0,0,0,0

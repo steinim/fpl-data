@@ -59147,7 +59147,7 @@
  {
   "code": 2645355,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 161,
   "kickoff_time": "2026-12-26T12:30:00Z",
@@ -59498,7 +59498,7 @@
  {
   "code": 2645358,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 164,
   "kickoff_time": "2026-12-26T15:00:00Z",
@@ -59840,7 +59840,7 @@
  {
   "code": 2645359,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 165,
   "kickoff_time": "2026-12-26T15:00:00Z",
@@ -60226,7 +60226,7 @@
  {
   "code": 2645361,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 167,
   "kickoff_time": "2026-12-26T15:00:00Z",
@@ -60578,7 +60578,7 @@
  {
   "code": 2645364,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 170,
   "kickoff_time": "2026-12-26T15:00:00Z",
@@ -60939,7 +60939,7 @@
  {
   "code": 2645360,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 166,
   "kickoff_time": "2026-12-26T17:30:00Z",
@@ -61312,7 +61312,7 @@
  {
   "code": 2645363,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 169,
   "kickoff_time": "2026-12-26T20:00:00Z",
@@ -61667,7 +61667,7 @@
  {
   "code": 2645356,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 162,
   "kickoff_time": "2026-12-27T14:00:00Z",
@@ -62031,7 +62031,7 @@
  {
   "code": 2645362,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 168,
   "kickoff_time": "2026-12-27T16:30:00Z",
@@ -62405,7 +62405,7 @@
  {
   "code": 2645357,
   "event": 17,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 163,
   "kickoff_time": "2026-12-27T19:00:00Z",

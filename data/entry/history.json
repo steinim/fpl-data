@@ -14,6 +14,11 @@
    "event": 16,
    "name": "bboost",
    "time": "2026-12-18T20:18:49.310275Z"
+  },
+  {
+   "event": 18,
+   "name": "freehit",
+   "time": "2026-12-28T21:12:01.642896Z"
   }
  ],
  "current": [
@@ -271,6 +276,21 @@
    "rank_sort": 7984487,
    "total_points": 1043,
    "value": 1015
+  },
+  {
+   "bank": 28,
+   "event": 18,
+   "event_transfers": 0,
+   "event_transfers_cost": 0,
+   "overall_rank": 1074059,
+   "overall_rank_percentage": null,
+   "percentile_rank": null,
+   "points": 0,
+   "points_on_bench": 0,
+   "rank": null,
+   "rank_sort": null,
+   "total_points": 1043,
+   "value": 1012
   }
  ],
  "past": [

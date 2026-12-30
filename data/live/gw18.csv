@@ -5,10 +5,10 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 339,Longstaff,Leeds,MID,4.8,90,0,2,1,0,0,9,2,41,0,0,11
 388,Guéhi,Man City,DEF,5.8,90,0,0,1,0,0,10,2,30,0,0,10
 587,Rulli,Man City,GKP,4.9,90,0,0,1,0,3,0,3,33,0,0,10
-138,Kostoulas,Brighton,FWD,5.4,81,1,0,0,1,0,8,3,36,1,0,8
+138,Kostoulas,Brighton,FWD,5.4,81,1,0,0,1,0,8,3,34,1,0,8
 229,Tarkowski,Everton,DEF,6.1,90,0,0,1,0,0,13,0,24,0,0,8
 390,Rúben,Man City,DEF,5.4,90,0,0,1,0,0,9,1,29,0,0,7
-401,Marmoush,Spurs,FWD,7.0,72,1,0,0,1,0,4,2,28,1,0,7
+401,Marmoush,Spurs,FWD,7.0,72,1,0,0,1,0,3,2,28,1,0,7
 226,Pickford,Everton,GKP,5.4,90,0,0,1,0,2,0,0,27,0,0,6
 230,Branthwaite,Everton,DEF,5.5,90,0,0,1,0,0,3,0,22,0,0,6
 232,O'Brien,Everton,DEF,4.8,90,0,0,1,0,0,2,0,21,0,0,6
@@ -20,42 +20,42 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 385,Trafford,Leeds,GKP,5.2,90,0,0,1,0,2,0,0,30,0,0,6
 387,O'Reilly,Man City,DEF,6.1,90,0,0,1,0,0,7,0,26,0,0,6
 389,Matheus N.,Man City,DEF,5.9,63,0,0,1,0,0,2,0,22,0,0,6
-614,Hadjam,Brighton,DEF,4.5,90,0,0,0,1,0,16,2,28,0,0,6
+514,Tel,Spurs,MID,5.6,72,0,1,0,1,0,4,1,27,0,0,6
 124,Groß,Brighton,MID,6.4,90,0,1,0,1,0,7,0,23,0,0,5
-514,Tel,Spurs,MID,5.6,72,0,1,0,1,0,5,0,27,0,0,5
 260,Wilson,Leeds,MID,6.1,29,0,1,0,0,0,0,0,15,0,0,4
 504,Vuskovic,Brighton,DEF,5.7,90,0,0,0,1,0,11,0,14,0,0,4
-525,Fernandes,Spurs,MID,5.5,90,0,0,0,1,0,13,0,14,0,0,4
-113,F.Kadıoğlu,Brighton,DEF,4.3,76,0,0,0,1,0,12,0,12,1,0,3
+525,Fernandes,Spurs,MID,5.5,90,0,0,0,1,0,14,0,14,0,0,4
+614,Hadjam,Brighton,DEF,4.5,90,0,0,0,1,0,15,0,26,0,0,4
+113,F.Kadıoğlu,Brighton,DEF,4.3,76,0,0,0,1,0,13,0,12,1,0,3
 127,Gomez,Brighton,MID,5.1,76,0,0,0,1,0,14,0,6,1,0,3
 209,Johnson,Everton,MID,5.7,78,0,0,1,0,0,1,0,5,0,0,3
-236,Dewsbury-Hall,Everton,MID,6.6,90,0,0,1,0,0,10,0,16,0,0,3
+236,Dewsbury-Hall,Everton,MID,6.6,90,0,0,1,0,0,10,0,18,0,0,3
 239,Garner,Everton,MID,6.0,90,0,0,1,0,0,10,0,17,0,0,3
 242,George,Everton,MID,5.4,90,0,0,1,0,0,10,0,18,0,0,3
-243,Alcaraz,Everton,MID,4.7,84,0,0,1,0,0,8,0,11,0,0,3
+243,Alcaraz,Everton,MID,4.7,84,0,0,1,0,0,8,0,12,0,0,3
 244,Armstrong,Everton,MID,5.0,78,0,0,1,0,0,10,0,11,0,0,3
 289,Crooks,Hull City,MID,4.3,90,0,0,0,5,0,12,0,4,1,0,3
 336,Okafor,Leeds,MID,5.6,60,0,0,1,0,0,3,0,10,0,0,3
 338,Ampadu,Leeds,MID,5.3,90,0,0,1,0,0,7,0,14,0,0,3
 345,Tanaka,Leeds,MID,4.9,60,0,0,1,0,0,2,0,10,0,0,3
-397,Semenyo,Man City,MID,8.1,90,0,0,1,0,0,2,0,7,0,0,3
+397,Semenyo,Man City,MID,8.1,90,0,0,1,0,0,3,0,7,0,0,3
 399,Cherki,Man City,MID,7.4,63,0,0,1,0,0,6,0,14,0,0,3
 481,Anderson,Man City,MID,6.2,90,0,0,1,0,0,6,0,20,0,0,3
 496,Kinsky,Spurs,GKP,4.5,90,0,0,0,1,4,0,0,20,0,0,3
 616,Bouaddi,Man City,MID,5.5,90,0,0,1,0,0,9,0,13,0,0,3
 109,Verbruggen,Brighton,GKP,5.0,90,0,0,0,1,2,0,0,11,0,0,2
 112,Van Hecke,Spurs,DEF,5.1,90,0,0,0,1,0,9,0,13,0,0,2
-115,De Cuyper,Brighton,DEF,5.9,67,0,0,0,1,0,3,0,9,0,0,2
+115,De Cuyper,Brighton,DEF,5.9,67,0,0,0,1,0,3,0,10,0,0,2
 123,Hinshelwood,Brighton,MID,5.8,66,0,0,0,1,0,4,0,8,0,0,2
 290,Slater,Hull City,MID,4.5,90,0,0,0,5,0,7,0,8,0,0,2
 328,Struijk,Brighton,DEF,4.9,90,0,0,0,1,0,5,0,7,0,0,2
 340,Gelhardt,Hull City,MID,5.0,76,0,0,0,3,0,5,0,10,0,0,2
 400,Doku,Man City,MID,7.4,63,0,0,1,0,0,4,0,4,1,0,2
 411,Haaland,Man City,FWD,15.9,90,0,0,1,0,0,5,0,5,0,0,2
-502,Robertson,Spurs,DEF,4.3,78,0,0,0,1,0,7,0,11,0,0,2
+502,Robertson,Spurs,DEF,4.3,78,0,0,0,1,0,8,0,11,0,0,2
 503,Van de Ven,Spurs,DEF,5.0,90,0,0,0,1,0,9,0,17,0,0,2
 520,Bergvall,Spurs,MID,5.3,72,0,0,0,1,0,5,0,8,0,0,2
-522,Gray,Spurs,MID,4.8,90,0,0,0,1,0,10,0,10,0,0,2
+522,Gray,Spurs,MID,4.8,90,0,0,0,1,0,10,0,12,0,0,2
 639,Andrés,Brighton,MID,5.5,90,0,0,0,1,0,7,0,13,0,0,2
 119,Costinha,Brighton,DEF,4.5,13,0,0,0,0,0,1,0,4,0,0,1
 122,Minteh,Brighton,MID,5.8,13,0,0,0,0,0,1,0,6,0,0,1
@@ -198,7 +198,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 121,Mitoma,Brighton,MID,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 126,O'Riley,Brighton,MID,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 128,Buonanotte,Brighton,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-130,Wieffer,Brighton,DEF,4.8,22,0,0,0,0,0,2,0,3,1,0,0
+130,Wieffer,Brighton,DEF,4.8,22,0,0,0,0,0,1,0,1,1,0,0
 131,Baleba,Man Utd,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 132,Howell,Brighton,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 133,Watson,Brighton,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -530,7 +530,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 515,Maddison,Spurs,MID,6.3,17,0,0,0,0,0,1,0,0,1,0,0
 517,Odobert,Spurs,MID,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 518,P.M.Sarr,Spurs,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
-519,Gallagher,Spurs,MID,5.2,45,0,0,0,1,0,4,0,-1,1,0,0
+519,Gallagher,Spurs,MID,5.2,45,0,0,0,1,0,4,0,3,1,0,0
 521,Kulusevski,Spurs,MID,6.5,0,0,0,0,0,0,0,0,0,0,0,0
 523,Moore,Spurs,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 524,Olusesi,Spurs,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0

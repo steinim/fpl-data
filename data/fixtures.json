@@ -63256,16 +63256,16 @@
      {
       "element": 138,
       "value": 3
-     },
-     {
-      "element": 614,
-      "value": 2
      }
     ],
     "h": [
      {
       "element": 401,
       "value": 2
+     },
+     {
+      "element": 514,
+      "value": 1
      }
     ],
     "identifier": "bonus"
@@ -63274,11 +63274,11 @@
     "a": [
      {
       "element": 138,
-      "value": 36
+      "value": 34
      },
      {
       "element": 614,
-      "value": 28
+      "value": 26
      },
      {
       "element": 124,
@@ -63302,7 +63302,7 @@
      },
      {
       "element": 115,
-      "value": 9
+      "value": 10
      },
      {
       "element": 123,
@@ -63334,7 +63334,7 @@
      },
      {
       "element": 130,
-      "value": 3
+      "value": 1
      }
     ],
     "h": [
@@ -63363,12 +63363,12 @@
       "value": 13
      },
      {
-      "element": 502,
-      "value": 11
+      "element": 522,
+      "value": 12
      },
      {
-      "element": 522,
-      "value": 10
+      "element": 502,
+      "value": 11
      },
      {
       "element": 520,
@@ -63387,16 +63387,16 @@
       "value": 4
      },
      {
+      "element": 519,
+      "value": 3
+     },
+     {
       "element": 526,
       "value": 3
      },
      {
       "element": 601,
       "value": 1
-     },
-     {
-      "element": 519,
-      "value": -1
      }
     ],
     "identifier": "bps"
@@ -63405,7 +63405,7 @@
     "a": [
      {
       "element": 614,
-      "value": 16
+      "value": 15
      },
      {
       "element": 127,
@@ -63413,7 +63413,7 @@
      },
      {
       "element": 113,
-      "value": 12
+      "value": 13
      },
      {
       "element": 504,
@@ -63448,22 +63448,22 @@
       "value": 2
      },
      {
-      "element": 130,
-      "value": 2
-     },
-     {
       "element": 119,
       "value": 1
      },
      {
       "element": 122,
       "value": 1
+     },
+     {
+      "element": 130,
+      "value": 1
      }
     ],
     "h": [
      {
       "element": 525,
-      "value": 13
+      "value": 14
      },
      {
       "element": 522,
@@ -63479,11 +63479,7 @@
      },
      {
       "element": 502,
-      "value": 7
-     },
-     {
-      "element": 514,
-      "value": 5
+      "value": 8
      },
      {
       "element": 516,
@@ -63494,12 +63490,16 @@
       "value": 5
      },
      {
-      "element": 401,
+      "element": 514,
       "value": 4
      },
      {
       "element": 519,
       "value": 4
+     },
+     {
+      "element": 401,
+      "value": 3
      },
      {
       "element": 498,
@@ -63698,6 +63698,10 @@
       "value": 21
      },
      {
+      "element": 236,
+      "value": 18
+     },
+     {
       "element": 242,
       "value": 18
      },
@@ -63706,12 +63710,8 @@
       "value": 17
      },
      {
-      "element": 236,
-      "value": 16
-     },
-     {
       "element": 243,
-      "value": 11
+      "value": 12
      },
      {
       "element": 244,
@@ -63779,11 +63779,11 @@
       "value": 3
      },
      {
-      "element": 389,
-      "value": 2
+      "element": 397,
+      "value": 3
      },
      {
-      "element": 397,
+      "element": 389,
       "value": 2
      }
     ],

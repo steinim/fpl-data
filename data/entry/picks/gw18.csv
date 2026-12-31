@@ -3,7 +3,7 @@ slot,web_name,team,pos,multiplier,captain,vice,minutes,raw_points,effective_poin
 2,Muharemović,Leeds,DEF,1,False,False,90,6,6,26,0
 3,De Cuyper,Brighton,DEF,1,False,False,67,2,2,10,0
 4,Silva,Bournemouth,DEF,1,False,False,90,9,9,28,1
-5,B.Fernandes,Man Utd,MID,2,True,False,90,10,20,29,2
+5,B.Fernandes,Man Utd,MID,2,True,False,90,8,16,28,2
 6,Gibbs-White,Nott'm Forest,MID,1,False,False,90,9,9,36,2
 7,Barnes,Newcastle,MID,1,False,False,90,15,15,48,3
 8,Tavernier,Bournemouth,MID,1,False,False,27,1,1,11,0

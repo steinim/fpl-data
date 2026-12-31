@@ -62773,7 +62773,7 @@
  {
   "code": 2645370,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 176,
   "kickoff_time": "2026-12-29T19:30:00Z",
@@ -63138,7 +63138,7 @@
  {
   "code": 2645374,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 180,
   "kickoff_time": "2026-12-29T19:30:00Z",
@@ -63531,7 +63531,7 @@
  {
   "code": 2645368,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 174,
   "kickoff_time": "2026-12-29T20:15:00Z",
@@ -63850,7 +63850,7 @@
  {
   "code": 2645366,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 172,
   "kickoff_time": "2026-12-30T19:30:00Z",
@@ -64018,11 +64018,11 @@
       "value": 10
      },
      {
-      "element": 87,
-      "value": 6
+      "element": 88,
+      "value": 8
      },
      {
-      "element": 88,
+      "element": 87,
       "value": 6
      },
      {
@@ -64045,7 +64045,7 @@
      },
      {
       "element": 110,
-      "value": 13
+      "value": 14
      },
      {
       "element": 175,
@@ -64068,6 +64068,10 @@
       "value": 4
      },
      {
+      "element": 184,
+      "value": 3
+     },
+     {
       "element": 186,
       "value": 3
      },
@@ -64078,10 +64082,6 @@
      {
       "element": 584,
       "value": 2
-     },
-     {
-      "element": 184,
-      "value": 1
      },
      {
       "element": 173,
@@ -64105,11 +64105,11 @@
    {
     "a": [
      {
-      "element": 85,
-      "value": 12
+      "element": 98,
+      "value": 13
      },
      {
-      "element": 98,
+      "element": 85,
       "value": 12
      },
      {
@@ -64130,7 +64130,7 @@
      },
      {
       "element": 102,
-      "value": 5
+      "value": 4
      },
      {
       "element": 88,
@@ -64167,11 +64167,11 @@
       "value": 11
      },
      {
-      "element": 104,
+      "element": 184,
       "value": 9
      },
      {
-      "element": 184,
+      "element": 104,
       "value": 8
      },
      {
@@ -64220,7 +64220,7 @@
  {
   "code": 2645367,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 173,
   "kickoff_time": "2026-12-30T19:30:00Z",
@@ -64606,7 +64606,7 @@
  {
   "code": 2645369,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 175,
   "kickoff_time": "2026-12-30T19:30:00Z",
@@ -64705,7 +64705,7 @@
      },
      {
       "element": 16,
-      "value": 2
+      "value": 1
      }
     ],
     "h": [],
@@ -64715,7 +64715,7 @@
     "a": [
      {
       "element": 557,
-      "value": 36
+      "value": 38
      },
      {
       "element": 15,
@@ -64723,7 +64723,7 @@
      },
      {
       "element": 16,
-      "value": 27
+      "value": 26
      },
      {
       "element": 26,
@@ -64735,7 +64735,7 @@
      },
      {
       "element": 9,
-      "value": 15
+      "value": 14
      },
      {
       "element": 452,
@@ -64751,7 +64751,7 @@
      },
      {
       "element": 5,
-      "value": 8
+      "value": 7
      },
      {
       "element": 1,
@@ -64797,11 +64797,11 @@
      },
      {
       "element": 266,
-      "value": 15
+      "value": 13
      },
      {
       "element": 261,
-      "value": 14
+      "value": 12
      },
      {
       "element": 580,
@@ -64813,7 +64813,7 @@
      },
      {
       "element": 254,
-      "value": 5
+      "value": 6
      },
      {
       "element": 263,
@@ -64837,7 +64837,7 @@
      },
      {
       "element": 258,
-      "value": 1
+      "value": -1
      }
     ],
     "identifier": "bps"
@@ -64846,7 +64846,7 @@
     "a": [
      {
       "element": 452,
-      "value": 12
+      "value": 13
      },
      {
       "element": 15,
@@ -64869,19 +64869,19 @@
       "value": 7
      },
      {
-      "element": 16,
-      "value": 6
+      "element": 5,
+      "value": 5
      },
      {
-      "element": 5,
+      "element": 16,
+      "value": 5
+     },
+     {
+      "element": 557,
       "value": 4
      },
      {
       "element": 26,
-      "value": 3
-     },
-     {
-      "element": 557,
       "value": 3
      },
      {
@@ -64891,12 +64891,12 @@
     ],
     "h": [
      {
-      "element": 650,
+      "element": 254,
       "value": 10
      },
      {
-      "element": 254,
-      "value": 8
+      "element": 650,
+      "value": 10
      },
      {
       "element": 256,
@@ -64904,6 +64904,14 @@
      },
      {
       "element": 265,
+      "value": 8
+     },
+     {
+      "element": 258,
+      "value": 7
+     },
+     {
+      "element": 266,
       "value": 7
      },
      {
@@ -64911,15 +64919,7 @@
       "value": 7
      },
      {
-      "element": 258,
-      "value": 6
-     },
-     {
       "element": 261,
-      "value": 6
-     },
-     {
-      "element": 266,
       "value": 6
      },
      {
@@ -64935,11 +64935,11 @@
       "value": 2
      },
      {
-      "element": 635,
-      "value": 2
+      "element": 569,
+      "value": 1
      },
      {
-      "element": 569,
+      "element": 635,
       "value": 1
      }
     ],
@@ -64956,7 +64956,7 @@
  {
   "code": 2645372,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 178,
   "kickoff_time": "2026-12-30T19:30:00Z",
@@ -65076,7 +65076,7 @@
       "value": 3
      },
      {
-      "element": 422,
+      "element": 418,
       "value": 2
      },
      {
@@ -65089,19 +65089,19 @@
    {
     "a": [
      {
-      "element": 533,
-      "value": 15
-     },
-     {
-      "element": 613,
-      "value": 15
-     },
-     {
       "element": 545,
       "value": 14
      },
      {
+      "element": 613,
+      "value": 14
+     },
+     {
       "element": 529,
+      "value": 12
+     },
+     {
+      "element": 533,
       "value": 12
      },
      {
@@ -65117,15 +65117,15 @@
       "value": 7
      },
      {
-      "element": 536,
-      "value": 6
-     },
-     {
       "element": 539,
       "value": 6
      },
      {
       "element": 542,
+      "value": 6
+     },
+     {
+      "element": 536,
       "value": 4
      },
      {
@@ -65147,20 +65147,20 @@
       "value": 48
      },
      {
-      "element": 422,
-      "value": 29
+      "element": 418,
+      "value": 28
      },
      {
       "element": 426,
-      "value": 29
+      "value": 28
      },
      {
-      "element": 418,
-      "value": 26
+      "element": 422,
+      "value": 27
      },
      {
       "element": 423,
-      "value": 25
+      "value": 27
      },
      {
       "element": 432,
@@ -65176,7 +65176,7 @@
      },
      {
       "element": 427,
-      "value": 12
+      "value": 15
      },
      {
       "element": 43,
@@ -65184,7 +65184,7 @@
      },
      {
       "element": 415,
-      "value": 8
+      "value": 11
      },
      {
       "element": 417,
@@ -65216,24 +65216,28 @@
       "value": 9
      },
      {
-      "element": 533,
-      "value": 8
-     },
-     {
-      "element": 550,
-      "value": 6
-     },
-     {
       "element": 501,
-      "value": 5
+      "value": 7
+     },
+     {
+      "element": 533,
+      "value": 7
      },
      {
       "element": 539,
+      "value": 6
+     },
+     {
+      "element": 550,
       "value": 5
      },
      {
       "element": 668,
       "value": 5
+     },
+     {
+      "element": 542,
+      "value": 3
      },
      {
       "element": 553,
@@ -65248,41 +65252,37 @@
       "value": 2
      },
      {
-      "element": 542,
-      "value": 2
-     },
-     {
       "element": 536,
-      "value": 1
+      "value": 2
      }
     ],
     "h": [
      {
-      "element": 162,
-      "value": 13
+      "element": 418,
+      "value": 15
      },
      {
-      "element": 426,
-      "value": 12
+      "element": 162,
+      "value": 13
      },
      {
       "element": 432,
       "value": 12
      },
      {
-      "element": 418,
+      "element": 415,
       "value": 11
      },
      {
-      "element": 415,
+      "element": 426,
+      "value": 11
+     },
+     {
+      "element": 423,
       "value": 10
      },
      {
       "element": 422,
-      "value": 7
-     },
-     {
-      "element": 423,
       "value": 7
      },
      {
@@ -65295,14 +65295,14 @@
      },
      {
       "element": 427,
-      "value": 2
-     },
-     {
-      "element": 431,
-      "value": 2
+      "value": 3
      },
      {
       "element": 417,
+      "value": 1
+     },
+     {
+      "element": 431,
       "value": 1
      }
     ],
@@ -65319,7 +65319,7 @@
  {
   "code": 2645373,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 179,
   "kickoff_time": "2026-12-30T19:30:00Z",
@@ -65701,7 +65701,7 @@
  {
   "code": 2645365,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 171,
   "kickoff_time": "2026-12-30T20:15:00Z",
@@ -65862,11 +65862,11 @@
      },
      {
       "element": 368,
-      "value": 42
+      "value": 47
      },
      {
       "element": 375,
-      "value": 34
+      "value": 35
      },
      {
       "element": 370,
@@ -65889,24 +65889,24 @@
       "value": 18
      },
      {
-      "element": 379,
-      "value": 12
-     },
-     {
       "element": 627,
       "value": 12
      },
      {
       "element": 362,
+      "value": 10
+     },
+     {
+      "element": 379,
       "value": 9
      },
      {
-      "element": 359,
-      "value": 6
+      "element": 579,
+      "value": 8
      },
      {
-      "element": 579,
-      "value": 5
+      "element": 359,
+      "value": 7
      },
      {
       "element": 364,
@@ -65924,7 +65924,7 @@
     "h": [
      {
       "element": 45,
-      "value": 52
+      "value": 49
      },
      {
       "element": 47,
@@ -65932,11 +65932,11 @@
      },
      {
       "element": 53,
-      "value": 18
+      "value": 19
      },
      {
       "element": 631,
-      "value": 16
+      "value": 15
      },
      {
       "element": 166,
@@ -65947,15 +65947,11 @@
       "value": 7
      },
      {
-      "element": 597,
-      "value": 4
+      "element": 52,
+      "value": 5
      },
      {
       "element": 46,
-      "value": 3
-     },
-     {
-      "element": 52,
       "value": 3
      },
      {
@@ -65963,12 +65959,16 @@
       "value": 3
      },
      {
-      "element": 41,
-      "value": 1
+      "element": 597,
+      "value": 2
      },
      {
       "element": 36,
-      "value": -1
+      "value": 1
+     },
+     {
+      "element": 41,
+      "value": 1
      },
      {
       "element": 596,
@@ -65980,11 +65980,11 @@
      },
      {
       "element": 630,
-      "value": -14
+      "value": -13
      },
      {
       "element": 33,
-      "value": -24
+      "value": -25
      }
     ],
     "identifier": "bps"
@@ -65997,26 +65997,26 @@
      },
      {
       "element": 579,
-      "value": 15
+      "value": 17
      },
      {
       "element": 375,
-      "value": 11
+      "value": 12
      },
      {
       "element": 372,
-      "value": 10
+      "value": 9
      },
      {
       "element": 366,
       "value": 8
      },
      {
-      "element": 359,
+      "element": 362,
       "value": 7
      },
      {
-      "element": 362,
+      "element": 359,
       "value": 6
      },
      {
@@ -66055,19 +66055,19 @@
      },
      {
       "element": 631,
-      "value": 10
+      "value": 9
+     },
+     {
+      "element": 36,
+      "value": 7
      },
      {
       "element": 32,
       "value": 6
      },
      {
-      "element": 36,
-      "value": 6
-     },
-     {
       "element": 53,
-      "value": 5
+      "value": 6
      },
      {
       "element": 630,
@@ -66087,7 +66087,7 @@
      },
      {
       "element": 52,
-      "value": 2
+      "value": 3
      },
      {
       "element": 41,
@@ -66107,7 +66107,7 @@
  {
   "code": 2645371,
   "event": 18,
-  "finished": false,
+  "finished": true,
   "finished_provisional": true,
   "id": 177,
   "kickoff_time": "2026-12-30T20:15:00Z",
@@ -66213,12 +66213,12 @@
    {
     "a": [
      {
-      "element": 40,
+      "element": 159,
       "value": 3
      },
      {
-      "element": 159,
-      "value": 3
+      "element": 40,
+      "value": 2
      },
      {
       "element": 144,
@@ -66231,11 +66231,11 @@
    {
     "a": [
      {
-      "element": 40,
-      "value": 58
+      "element": 159,
+      "value": 59
      },
      {
-      "element": 159,
+      "element": 40,
       "value": 58
      },
      {
@@ -66359,7 +66359,7 @@
     "a": [
      {
       "element": 159,
-      "value": 10
+      "value": 11
      },
      {
       "element": 40,
@@ -66403,6 +66403,10 @@
      },
      {
       "element": 158,
+      "value": 1
+     },
+     {
+      "element": 164,
       "value": 1
      },
      {

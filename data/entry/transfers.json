@@ -1,5 +1,23 @@
 [
  {
+  "element_in": 165,
+  "element_in_cost": 78,
+  "element_out": 249,
+  "element_out_cost": 56,
+  "entry": 1561629,
+  "event": 19,
+  "time": "2027-01-01T17:32:30.721436Z"
+ },
+ {
+  "element_in": 15,
+  "element_in_cost": 69,
+  "element_out": 68,
+  "element_out_cost": 65,
+  "entry": 1561629,
+  "event": 19,
+  "time": "2027-01-01T17:32:30.717846Z"
+ },
+ {
   "element_in": 453,
   "element_in_cost": 67,
   "element_out": 45,

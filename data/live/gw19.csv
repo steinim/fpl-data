@@ -1,26 +1,33 @@
 id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,saves,defensive_contribution,bonus,bps,yellow_cards,red_cards,total_points
-336,Okafor,Leeds,MID,5.6,16,1,0,0,0,0,2,0,25,0,0,6
-346,Calvert-Lewin,Leeds,FWD,6.6,16,0,1,0,0,0,1,0,16,0,0,4
-209,Johnson,Everton,MID,5.7,16,0,0,0,1,0,0,0,3,0,0,1
-226,Pickford,Everton,GKP,5.4,16,0,0,0,1,0,0,0,0,0,0,1
-229,Tarkowski,Everton,DEF,6.1,16,0,0,0,1,0,0,0,-1,0,0,1
-230,Branthwaite,Everton,DEF,5.5,16,0,0,0,1,0,2,0,1,0,0,1
-232,O'Brien,Everton,DEF,4.8,16,0,0,0,1,0,2,0,3,0,0,1
-233,Mykolenko,Everton,DEF,4.4,16,0,0,0,1,0,0,0,-1,0,0,1
-236,Dewsbury-Hall,Everton,MID,6.6,16,0,0,0,1,0,0,0,3,0,0,1
-239,Garner,Everton,MID,6.0,16,0,0,0,1,0,5,0,5,0,0,1
-243,Alcaraz,Everton,MID,4.7,16,0,0,0,1,0,1,0,3,0,0,1
-244,Armstrong,Everton,MID,5.0,16,0,0,0,1,0,0,0,3,0,0,1
-246,Röhl,Everton,MID,4.9,16,0,0,0,1,0,1,0,3,0,0,1
-330,Bogle,Leeds,DEF,5.0,16,0,0,0,0,0,1,0,3,0,0,1
-331,Gudmundsson,Leeds,DEF,4.5,16,0,0,0,0,0,2,0,4,0,0,1
-332,Justin,Leeds,DEF,4.6,16,0,0,0,0,0,1,0,3,0,0,1
-334,Muharemović,Leeds,DEF,5.6,16,0,0,0,0,0,2,0,4,0,0,1
-338,Ampadu,Leeds,MID,5.3,16,0,0,0,0,0,3,0,4,0,0,1
-339,Longstaff,Leeds,MID,4.8,16,0,0,0,0,0,2,0,3,0,0,1
-345,Tanaka,Leeds,MID,4.9,16,0,0,0,0,0,2,0,5,0,0,1
-385,Trafford,Leeds,GKP,5.3,16,0,0,0,0,0,0,0,3,0,0,1
-598,Elvedi,Leeds,DEF,4.6,16,0,0,0,0,0,0,0,3,0,0,1
+346,Calvert-Lewin,Leeds,FWD,6.6,90,1,1,0,1,0,4,3,41,0,0,12
+339,Longstaff,Leeds,MID,4.8,69,1,0,1,0,0,5,2,32,0,0,10
+243,Alcaraz,Everton,MID,4.7,90,1,0,0,3,0,10,2,32,0,0,9
+336,Okafor,Leeds,MID,5.6,69,1,0,1,0,0,4,0,26,0,0,8
+345,Tanaka,Leeds,MID,4.9,82,0,1,0,1,0,6,0,24,0,0,5
+330,Bogle,Leeds,DEF,5.0,90,0,1,0,1,0,8,0,18,1,0,4
+239,Garner,Everton,MID,6.0,90,0,0,0,3,0,13,0,16,1,0,3
+226,Pickford,Everton,GKP,5.4,90,0,0,0,3,3,0,0,5,0,0,2
+236,Dewsbury-Hall,Everton,MID,6.5,77,0,0,0,3,0,2,0,4,0,0,2
+331,Gudmundsson,Leeds,DEF,4.5,82,0,0,0,1,0,5,0,9,0,0,2
+332,Justin,Leeds,DEF,4.6,90,0,0,0,1,0,4,0,11,0,0,2
+334,Muharemović,Leeds,DEF,5.6,90,0,0,0,1,0,9,0,14,0,0,2
+338,Ampadu,Leeds,MID,5.3,90,0,0,0,1,0,11,0,15,0,0,2
+385,Trafford,Leeds,GKP,5.3,90,0,0,0,1,1,0,0,8,0,0,2
+598,Elvedi,Leeds,DEF,4.6,90,0,0,0,1,0,7,0,12,0,0,2
+209,Johnson,Everton,MID,5.7,45,0,0,0,3,0,1,0,1,0,0,1
+229,Tarkowski,Everton,DEF,6.1,90,0,0,0,3,0,8,0,1,0,0,1
+231,Keane,Everton,DEF,4.6,33,0,0,0,0,0,3,0,6,0,0,1
+232,O'Brien,Everton,DEF,4.8,90,0,0,0,3,0,8,0,3,0,0,1
+238,Grealish,Everton,MID,6.5,45,0,0,0,0,0,1,0,7,0,0,1
+242,George,Everton,MID,5.4,12,0,0,0,0,0,1,0,3,0,0,1
+244,Armstrong,Everton,MID,5.0,90,0,0,0,3,0,5,0,10,1,0,1
+246,Röhl,Everton,MID,4.9,45,0,0,0,3,0,4,0,6,0,0,1
+249,Barry,Everton,FWD,5.6,45,0,0,0,0,0,0,0,-1,0,0,1
+260,Wilson,Leeds,MID,6.1,20,0,0,0,1,0,3,0,-1,0,0,1
+329,Rodon,Leeds,DEF,4.2,7,0,0,0,0,0,0,0,3,0,0,1
+335,Stach,Leeds,MID,5.9,20,0,0,0,1,0,2,0,9,0,0,1
+343,James,Leeds,MID,4.9,7,0,0,0,0,0,2,0,5,0,0,1
+347,Nmecha,Leeds,FWD,5.2,1,0,0,0,0,0,1,0,3,0,0,1
 1,Raya,Arsenal,GKP,6.2,0,0,0,0,0,0,0,0,0,0,0,0
 2,Arrizabalaga,Arsenal,GKP,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 3,Meslier,Arsenal,GKP,4.8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -80,7 +87,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 57,Petrović,Bournemouth,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 58,Forster,Bournemouth,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 59,Dennis,Bournemouth,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
-60,Hill,Bournemouth,DEF,6.0,0,0,0,0,0,0,0,0,0,0,0,0
+60,Hill,Bournemouth,DEF,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 61,Truffert,Bournemouth,DEF,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 62,Diakité,Bournemouth,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 63,Milosavljević,Bournemouth,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -88,7 +95,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 65,J.Araujo,Bournemouth,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 66,Soler,Bournemouth,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 67,Rayan,Bournemouth,MID,6.3,0,0,0,0,0,0,0,0,0,0,0,0
-68,Tavernier,Bournemouth,MID,6.6,0,0,0,0,0,0,0,0,0,0,0,0
+68,Tavernier,Bournemouth,MID,6.5,0,0,0,0,0,0,0,0,0,0,0,0
 69,Scott,Bournemouth,MID,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 70,Kluivert,Bournemouth,MID,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 71,Cook,Bournemouth,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
@@ -99,7 +106,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 76,Tóth.A,Bournemouth,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 77,Adli,Bournemouth,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 78,Kroupi.Jr,Bournemouth,MID,7.3,0,0,0,0,0,0,0,0,0,0,0,0
-79,Evanilson,Bournemouth,FWD,6.5,0,0,0,0,0,0,0,0,0,0,0,0
+79,Evanilson,Bournemouth,FWD,6.4,0,0,0,0,0,0,0,0,0,0,0,0
 80,Enes Ünal,Bournemouth,FWD,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 81,Rodríguez,Bournemouth,FWD,6.0,0,0,0,0,0,0,0,0,0,0,0,0
 82,Kelleher,Brentford,GKP,5.0,0,0,0,0,0,0,0,0,0,0,0,0
@@ -149,7 +156,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 126,O'Riley,Brighton,MID,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 127,Gomez,Brighton,MID,5.1,0,0,0,0,0,0,0,0,0,0,0,0
 128,Buonanotte,Brighton,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-129,Ayari,Brighton,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
+129,Ayari,Brighton,MID,5.1,0,0,0,0,0,0,0,0,0,0,0,0
 130,Wieffer,Brighton,DEF,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 131,Baleba,Man Utd,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 132,Howell,Brighton,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -185,9 +192,9 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 162,Andrey Santos,Man Utd,MID,4.6,0,0,0,0,0,0,0,0,0,0,0,0
 163,D.Essugo,Chelsea,MID,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 164,Quenda,Chelsea,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
-165,João Pedro,Chelsea,FWD,7.8,0,0,0,0,0,0,0,0,0,0,0,0
+165,João Pedro,Chelsea,FWD,7.9,0,0,0,0,0,0,0,0,0,0,0,0
 166,N.Jackson,Aston Villa,FWD,7.0,0,0,0,0,0,0,0,0,0,0,0,0
-167,Delap,Nott'm Forest,FWD,5.3,0,0,0,0,0,0,0,0,0,0,0,0
+167,Delap,Nott'm Forest,FWD,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 168,Marc Guiu,Chelsea,FWD,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 169,Mheuka,Chelsea,FWD,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 170,Emegha,Chelsea,FWD,4.9,0,0,0,0,0,0,0,0,0,0,0,0
@@ -204,7 +211,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 181,Brau,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 182,Amenda,Coventry City,DEF,3.8,0,0,0,0,0,0,0,0,0,0,0,0
 183,Rudoni,Coventry City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-184,Grimes,Coventry City,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
+184,Grimes,Coventry City,MID,4.6,0,0,0,0,0,0,0,0,0,0,0,0
 185,Sakamoto,Coventry City,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 186,Mason-Clark,Coventry City,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 187,Eccles,Coventry City,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
@@ -221,7 +228,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 198,Henderson,Crystal Palace,GKP,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 199,Benitez,Crystal Palace,GKP,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 200,Lacroix,Chelsea,DEF,5.8,0,0,0,0,0,0,0,0,0,0,0,0
-201,Muñoz,Nott'm Forest,DEF,5.2,0,0,0,0,0,0,0,0,0,0,0,0
+201,Muñoz,Nott'm Forest,DEF,5.1,0,0,0,0,0,0,0,0,0,0,0,0
 202,Richards,Crystal Palace,DEF,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 203,Canvot,Crystal Palace,DEF,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 204,Mitchell,Crystal Palace,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
@@ -247,29 +254,26 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 225,Uche,Crystal Palace,FWD,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 227,Travers,Everton,GKP,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 228,King,Everton,GKP,4.4,0,0,0,0,0,0,0,0,0,0,0,0
-231,Keane,Everton,DEF,4.6,0,0,0,0,0,0,0,0,0,0,0,0
+230,Branthwaite,Everton,DEF,5.5,56,0,0,0,3,0,4,0,-5,0,0,0
+233,Mykolenko,Everton,DEF,4.4,90,0,0,0,3,0,8,0,-3,1,0,0
 234,Patterson,Everton,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 235,Aznou,Everton,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
-237,Ndiaye,Man City,MID,5.6,0,0,0,0,0,0,0,0,0,0,0,0
-238,Grealish,Everton,MID,6.5,0,0,0,0,0,0,0,0,0,0,0,0
+237,Ndiaye,Man City,MID,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 240,Iroegbunam,Hull City,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 241,McNeil,Crystal Palace,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
-242,George,Everton,MID,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 245,Dibling,Everton,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
 247,Hackney,Everton,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 248,Beto,Everton,FWD,5.4,0,0,0,0,0,0,0,0,0,0,0,0
-249,Barry,Everton,FWD,5.6,0,0,0,0,0,0,0,0,0,0,0,0
 250,Leno,Fulham,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 251,Lecomte,Fulham,GKP,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 252,McNally,Fulham,GKP,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 253,Andersen,Fulham,DEF,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 254,Robinson,Fulham,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
-255,J.Cuenca,Fulham,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
+255,J.Cuenca,Fulham,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 256,Tete,Fulham,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 257,Bassey,Fulham,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 258,Castagne,Fulham,DEF,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 259,Diop,Ipswich Town,DEF,3.8,0,0,0,0,0,0,0,0,0,0,0,0
-260,Wilson,Leeds,MID,6.1,0,0,0,0,0,0,0,0,0,0,0,0
 261,Iwobi,Fulham,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
 262,Smith Rowe,Fulham,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 263,Kevin,Fulham,MID,5.1,0,0,0,0,0,0,0,0,0,0,0,0
@@ -295,7 +299,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 283,Jacob,Hull City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 284,McCarthy,Hull City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
 285,McNair,Hull City,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
-286,Belloumi,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
+286,Belloumi,Hull City,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 287,Millar,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 288,Dowell,Hull City,MID,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 289,Crooks,Hull City,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
@@ -338,16 +342,12 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 326,Perri,Leeds,GKP,4.5,0,0,0,0,0,0,0,0,0,0,0,0
 327,Bijol,Leeds,DEF,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 328,Struijk,Brighton,DEF,4.9,0,0,0,0,0,0,0,0,0,0,0,0
-329,Rodon,Leeds,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 333,Bornauw,Leeds,DEF,4.5,0,0,0,0,0,0,0,0,0,0,0,0
-335,Stach,Leeds,MID,5.9,0,0,0,0,0,0,0,0,0,0,0,0
 337,Aaronson,Leeds,MID,5.1,0,0,0,0,0,0,0,0,0,0,0,0
 340,Gelhardt,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 341,Gnonto,Leeds,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 342,Harrison,Leeds,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-343,James,Leeds,MID,4.9,0,0,0,0,0,0,0,0,0,0,0,0
 344,Gruev,Leeds,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-347,Nmecha,Leeds,FWD,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 348,Piroe,Leeds,FWD,5.0,0,0,0,0,0,0,0,0,0,0,0,0
 349,Mateo Joseph,Leeds,FWD,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 350,A.Becker,Liverpool,GKP,5.5,0,0,0,0,0,0,0,0,0,0,0,0
@@ -366,7 +366,7 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 363,Leoni,Liverpool,DEF,3.9,0,0,0,0,0,0,0,0,0,0,0,0
 364,Tsimikas,Liverpool,DEF,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 365,Ramsay,Liverpool,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
-366,Wirtz,Liverpool,MID,8.1,0,0,0,0,0,0,0,0,0,0,0,0
+366,Wirtz,Liverpool,MID,8.2,0,0,0,0,0,0,0,0,0,0,0,0
 367,Gakpo,Liverpool,MID,7.0,0,0,0,0,0,0,0,0,0,0,0,0
 368,Szoboszlai,Liverpool,MID,6.9,0,0,0,0,0,0,0,0,0,0,0,0
 369,Ngumoha,Liverpool,MID,5.7,0,0,0,0,0,0,0,0,0,0,0,0
@@ -644,14 +644,14 @@ id,web_name,team,pos,price,minutes,goals,assists,clean_sheets,goals_conceded,sav
 643,Chilwell,Crystal Palace,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 644,Timber,Crystal Palace,MID,4.8,0,0,0,0,0,0,0,0,0,0,0,0
 645,Mouzakitis,Hull City,MID,5.0,0,0,0,0,0,0,0,0,0,0,0,0
-646,Fofana,Sunderland,MID,5.3,0,0,0,0,0,0,0,0,0,0,0,0
+646,Fofana,Sunderland,MID,5.2,0,0,0,0,0,0,0,0,0,0,0,0
 647,Osorio,Crystal Palace,MID,5.4,0,0,0,0,0,0,0,0,0,0,0,0
 648,Bahoya,Leeds,MID,4.7,0,0,0,0,0,0,0,0,0,0,0,0
 649,Maitland-Niles,Everton,DEF,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 650,Affengruber,Fulham,DEF,4.2,0,0,0,0,0,0,0,0,0,0,0,0
 651,J.Angulo,Sunderland,FWD,4.4,0,0,0,0,0,0,0,0,0,0,0,0
 652,Azeez,Brighton,MID,5.5,0,0,0,0,0,0,0,0,0,0,0,0
-653,Samba,Man City,MID,4.4,0,0,0,0,0,0,0,0,0,0,0,0
+653,Samba,Man City,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 654,Graham,Everton,MID,4.3,0,0,0,0,0,0,0,0,0,0,0,0
 655,Gboho,Coventry City,MID,5.5,0,0,0,0,0,0,0,0,0,0,0,0
 656,Mfuni,Coventry City,DEF,4.0,0,0,0,0,0,0,0,0,0,0,0,0
